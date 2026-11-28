@@ -1,4 +1,4 @@
-# Ashtavaidyan Pulamanthole Mooss Ayurveda Hospital & Pharmaceuticals (Est. 1795)
+## Institutional Open Knowledge Hub (Est. 1795)
 
 > **Book a Consultation or Enquire Directly**  
 > Hospital Consultations & Inpatient Desk: [+91 97780 04082](tel:+919778004082) · [WhatsApp Consultation Desk](https://wa.me/919778004082?text=Hello%20I%20would%20like%20to%20enquire%20about%20a%20consultation%20at%20Ashtavaidyan%20Pulamanthole%20Mooss%20Ayurveda%20Hospital)  
