@@ -1,5 +1,6 @@
 import csv
 import io
+import json
 import os
 import re
 from datetime import datetime, timezone, timedelta
@@ -10,13 +11,18 @@ SHEET_CSV_URL = (
     f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/gviz/tq"
     "?tqx=out:csv&sheet=Master_Consolidated_Calendar"
 )
-GBP_CLIENT_ID = os.environ["GBP_CLIENT_ID"]
-GBP_CLIENT_SECRET = os.environ["GBP_CLIENT_SECRET"]
-GBP_REFRESH_TOKEN = os.environ["GBP_REFRESH_TOKEN"]
+LOCAL_QUEUE_PATH = os.getenv("LOCAL_QUEUE_PATH", "data/all_connected_profiles_queue.json")
+GBP_CLIENT_ID = os.environ.get("GBP_CLIENT_ID", "").strip()
+GBP_CLIENT_SECRET = os.environ.get("GBP_CLIENT_SECRET", "").strip()
+GBP_REFRESH_TOKEN = os.environ.get("GBP_REFRESH_TOKEN", "").strip()
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def get_access_token() -> str:
+    if not (GBP_CLIENT_ID and GBP_CLIENT_SECRET and GBP_REFRESH_TOKEN):
+        raise RuntimeError(
+            "Missing required GitHub Secrets: GBP_CLIENT_ID, GBP_CLIENT_SECRET, and/or GBP_REFRESH_TOKEN."
+        )
     resp = requests.post(
         "https://oauth2.googleapis.com/token",
         data={
@@ -31,7 +37,7 @@ def get_access_token() -> str:
     return resp.json()["access_token"]
 
 
-def fetch_todays_rows(today_str: str, today_alt: str) -> list[dict]:
+def fetch_todays_rows_from_sheet(today_str: str, today_alt: str) -> list[dict]:
     resp = requests.get(SHEET_CSV_URL, timeout=30)
     resp.raise_for_status()
     rows = list(csv.reader(io.StringIO(resp.text)))
@@ -56,11 +62,47 @@ def fetch_todays_rows(today_str: str, today_alt: str) -> list[dict]:
     return matched
 
 
+def fetch_todays_rows_from_local_queue(today_str: str) -> list[dict]:
+    if not os.path.exists(LOCAL_QUEUE_PATH):
+        return []
+    with open(LOCAL_QUEUE_PATH, encoding="utf-8") as f:
+        items = json.load(f)
+    matched = []
+    for item in items:
+        if item.get("date") != today_str:
+            continue
+        account = (item.get("account") or "").lower()
+        vertical = (item.get("vertical") or "").lower()
+        if "temple" in account or "temple" in vertical:
+            continue
+        matched.append(
+            {
+                "Date": item.get("date", ""),
+                "Category": "Pharmacy" if "pharmacy" in vertical or "mooss.ayurveda" in account else "Hospital",
+                "Caption": item.get("caption", ""),
+                "Description": item.get("caption", ""),
+                "Instagram": item.get("image_url", "") or item.get("drive_url", ""),
+            }
+        )
+    return matched
+
+
+def fetch_todays_rows(today_str: str, today_alt: str) -> list[dict]:
+    try:
+        return fetch_todays_rows_from_sheet(today_str, today_alt)
+    except requests.HTTPError as exc:
+        print(f"Sheet CSV fetch returned {exc} (sheet is private); falling back to {LOCAL_QUEUE_PATH}.")
+        return fetch_todays_rows_from_local_queue(today_str)
+
+
 def extract_drive_image_url(row: dict) -> str | None:
     for key in ("Instagram", "Caption", "Description"):
-        m = re.search(r"drive\.google\.com/file/d/([A-Za-z0-9_-]+)", row.get(key, ""))
+        val = row.get(key, "")
+        m = re.search(r"drive\.google\.com/file/d/([A-Za-z0-9_-]+)", val)
         if m:
             return f"https://lh3.googleusercontent.com/d/{m.group(1)}"
+        if val.startswith("https://lh3.googleusercontent.com/"):
+            return val
     return None
 
 

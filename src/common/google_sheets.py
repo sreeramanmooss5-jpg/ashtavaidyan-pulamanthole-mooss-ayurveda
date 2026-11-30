@@ -2,6 +2,7 @@ import base64
 import json
 import os
 import random
+import re
 import time
 import urllib.request
 from typing import Any, Dict, List
@@ -14,6 +15,24 @@ SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets",
     "https://www.googleapis.com/auth/drive.readonly",
 ]
+
+
+def _normalize_private_key(pk: str) -> str:
+    text = pk.strip().strip('"').strip("'")
+    text = text.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\r\n", "\n")
+    m = re.search(
+        r"-----BEGIN ([A-Z0-9 ]+PRIVATE KEY)-----(.*?)-----END \1-----",
+        text,
+        re.DOTALL,
+    )
+    if m:
+        label = m.group(1)
+        body = re.sub(r"\s+", "", m.group(2))
+        wrapped = "\n".join(body[i : i + 64] for i in range(0, len(body), 64))
+        return f"-----BEGIN {label}-----\n{wrapped}\n-----END {label}-----\n"
+    if not text.endswith("\n"):
+        text += "\n"
+    return text
 
 
 def _parse_service_account_info(raw_value: str) -> Dict[str, Any]:
@@ -29,10 +48,7 @@ def _parse_service_account_info(raw_value: str) -> Dict[str, Any]:
     info = json.loads(val)
     pk = info.get("private_key")
     if isinstance(pk, str):
-        pk = pk.replace("\\n", "\n").strip()
-        if not pk.endswith("\n"):
-            pk += "\n"
-        info["private_key"] = pk
+        info["private_key"] = _normalize_private_key(pk)
     return info
 
 
