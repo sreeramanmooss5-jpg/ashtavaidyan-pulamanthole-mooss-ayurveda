@@ -35,6 +35,14 @@ def _normalize_private_key(pk: str) -> str:
     return text
 
 
+def _sanitize_webhook_url(raw_url: str) -> str:
+    val = (raw_url or "").strip()
+    m = re.search(r"https?://[^\s\"']+", val)
+    if m:
+        return m.group(0).strip("[]()")
+    return val
+
+
 def _parse_service_account_info(raw_value: str) -> Dict[str, Any]:
     val = (raw_value or "").strip()
     if not val:
@@ -57,8 +65,9 @@ class GoogleSheetsClient:
         self.max_retries = max_retries
         self.backoff_base_sec = backoff_base_sec
         self.timeout_sec = timeout_sec
-        self._apps_script_url = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
-        self._apps_script_token = os.environ.get("APPS_SCRIPT_TOKEN", "").strip()
+        raw_webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
+        self._apps_script_url = _sanitize_webhook_url(raw_webhook) if raw_webhook else ""
+        self._apps_script_token = os.environ.get("APPS_SCRIPT_TOKEN", "").strip().strip('"').strip("'")
         self._service = None
         if self._apps_script_url:
             return
