@@ -30,8 +30,13 @@ def run_workflow(workflow_key: str, dry_run: bool = False) -> int:
     if not _require_secret("CRM_SPREADSHEET_ID", cfg.crm_spreadsheet_id, logger):
         return 1
 
+    has_sheets_auth = bool(
+        cfg.apps_script_webhook_url
+        or cfg.google_service_account_json
+        or cfg.google_service_account_b64
+    )
     sheets = None
-    if cfg.google_service_account_json:
+    if has_sheets_auth:
         try:
             sheets = GoogleSheetsClient(
                 cfg.google_service_account_json,
@@ -43,7 +48,12 @@ def run_workflow(workflow_key: str, dry_run: bool = False) -> int:
             log_event(logger, "ERROR", "sheets_init_failed", error=str(exc))
             return 1
     elif workflow_key in ("crm_verification", "followup_eligibility", "daily_report", "weekly_review"):
-        log_event(logger, "ERROR", "missing_required_secret", secret_name="GOOGLE_SERVICE_ACCOUNT_JSON")
+        log_event(
+            logger,
+            "ERROR",
+            "missing_required_secret",
+            secret_name="APPS_SCRIPT_WEBHOOK_URL or GOOGLE_SERVICE_ACCOUNT_JSON",
+        )
         return 1
 
     idem_key = build_idempotency_key(workflow_key, "2026-11-22", cfg.sender_email)

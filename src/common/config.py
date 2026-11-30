@@ -16,6 +16,9 @@ class EngineConfig:
     gmail_client_secret: str = ""
     gmail_refresh_token: str = ""
     google_service_account_json: str = ""
+    google_service_account_b64: str = ""
+    apps_script_webhook_url: str = ""
+    apps_script_token: str = ""
 
 
 def load_config(dry_run: bool = False) -> EngineConfig:
@@ -34,4 +37,7 @@ def load_config(dry_run: bool = False) -> EngineConfig:
         gmail_client_secret=os.environ.get("GMAIL_CLIENT_SECRET", "").strip(),
         gmail_refresh_token=os.environ.get("GMAIL_REFRESH_TOKEN", "").strip(),
         google_service_account_json=os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip(),
+        google_service_account_b64=os.environ.get("GOOGLE_SERVICE_ACCOUNT_B64", "").strip(),
+        apps_script_webhook_url=os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip(),
+        apps_script_token=os.environ.get("APPS_SCRIPT_TOKEN", "").strip(),
     )
