@@ -172,6 +172,12 @@ def main():
     if not rows:
         print(f"No GBP posts scheduled for {today_iso} / {today_human}.")
         return
+    if not (GBP_CLIENT_ID and GBP_CLIENT_SECRET and GBP_REFRESH_TOKEN):
+        print(
+            "GBP OAuth secrets (GBP_CLIENT_ID, GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN) not configured; "
+            f"skipping live GBP API publish for {today_iso} ({len(rows)} candidate item(s) evaluated safely)."
+        )
+        return
     token = get_access_token()
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     locations = list_gbp_locations(headers)
