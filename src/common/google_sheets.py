@@ -61,13 +61,22 @@ def _parse_service_account_info(raw_value: str) -> Dict[str, Any]:
 
 
 class GoogleSheetsClient:
-    def __init__(self, service_account_json: str = "", timeout_sec: int = 30, max_retries: int = 3, backoff_base_sec: float = 1.0):
+    def __init__(
+        self,
+        service_account_json: str = "",
+        timeout_sec: int = 30,
+        max_retries: int = 3,
+        backoff_base_sec: float = 1.0,
+        apps_script_url: str = "",
+        apps_script_token: str = "",
+    ):
         self.max_retries = max_retries
         self.backoff_base_sec = backoff_base_sec
         self.timeout_sec = timeout_sec
-        raw_webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
+        raw_webhook = (apps_script_url or os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "")).strip()
+        raw_token = (apps_script_token or os.environ.get("APPS_SCRIPT_TOKEN", "")).strip().strip('"').strip("'")
         self._apps_script_url = _sanitize_webhook_url(raw_webhook) if raw_webhook else ""
-        self._apps_script_token = os.environ.get("APPS_SCRIPT_TOKEN", "").strip().strip('"').strip("'")
+        self._apps_script_token = raw_token
         self._service = None
         if self._apps_script_url:
             return
