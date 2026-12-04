@@ -1,14 +1,13 @@
 name: Pulamanthole Mooss Hourly AI Growth Orchestrator (PREPARED)
 
-# PREPARED ONLY: this workflow lives on a feature branch until reviewed and merged.
-# All existing B2B workflows remain untouched. This orchestrator is read-only:
-# no Gmail send, no CRM write, no draft creation, no workflow disablement.
+# PREPARED ONLY on feat/pulamanthole-zero-touch-orchestrator-prep (PR #7).
+# Existing main-branch workflows remain untouched until cutover approval.
 on:
   workflow_dispatch: {}
   schedule:
-    # Every hour (UTC). India local time is UTC+05:30.
+    # Single consolidated hourly orchestrator (UTC). India local time is UTC+05:30.
     - cron: "0 * * * *"
-    # 19:00 IST daily report (13:30 UTC); this run only executes the report step.
+    # 19:00 IST daily management report window (13:30 UTC).
     - cron: "30 13 * * *"
 
 permissions:
@@ -53,7 +52,7 @@ jobs:
       - name: Run regression tests
         run: pytest -q
 
-      - name: Determine scheduled report windows
+      - name: Determine scheduled windows
         id: clock
         shell: bash
         run: |
@@ -61,35 +60,39 @@ jobs:
           echo "utc_minute=$(date -u +%M)" >> "$GITHUB_OUTPUT"
           echo "utc_weekday=$(date -u +%u)" >> "$GITHUB_OUTPUT"
 
-      - name: Prospect research staging (read-only; no new discovery source wired)
+      - name: Hourly autonomous prospect discovery & qualification (dry-run)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow autonomous_discovery --dry-run
+
+      - name: Hourly prospect research staging (dry-run)
         if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow prospect_research --dry-run
 
-      - name: CRM verification
+      - name: Hourly Master & Global CRM verification
         if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow crm_verification --dry-run
 
-      - name: Inbox monitoring (single configured OAuth mailbox; read-only)
+      - name: Hourly multi-mailbox inbox monitoring (read-only)
         if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow inbox_monitor --dry-run
 
-      - name: Follow-up eligibility (approval queue only)
+      - name: Hourly follow-up eligibility check (approval queue only)
         if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow followup_eligibility --dry-run
 
-      - name: Daily management report (19:00 IST)
+      - name: Daily management report (19:00 IST / 13:30 UTC)
         if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_hour == '13' && steps.clock.outputs.utc_minute == '30')
         run: python -m src.runner --workflow daily_report --dry-run
 
-      - name: Weekly commercial review (Monday 10:30 IST hourly slot)
+      - name: Weekly commercial review (Monday 10:30 IST / 05:00 UTC)
         if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_weekday == '1' && steps.clock.outputs.utc_hour == '05' && steps.clock.outputs.utc_minute == '00')
         run: python -m src.runner --workflow weekly_review --dry-run
 
-      - name: Explicit no-send guard
+      - name: Explicit cutover safety guard
         if: always()
         shell: bash
         run: |
           echo "B2B_DRY_RUN=true"
           echo "B2B_ALLOW_EXTERNAL_SEND=false"
           echo "B2B_ALLOW_VERIFIED_SEND=false"
-          echo "No external email or CRM mutation is permitted by this workflow."
+          echo "Cutover gate active: no external email sent and no main workflows disabled."
