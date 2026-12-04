@@ -43,6 +43,8 @@ def run_workflow(workflow_key: str, dry_run: bool = False) -> int:
                 timeout_sec=cfg.api_timeout_sec,
                 max_retries=cfg.max_retries,
                 backoff_base_sec=cfg.backoff_base_sec,
+                apps_script_url=cfg.apps_script_url,
+                apps_script_token=cfg.apps_script_token,
             )
         except Exception as exc:
             log_event(logger, "ERROR", "sheets_init_failed", error=str(exc))
