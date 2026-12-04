@@ -176,6 +176,7 @@ def main():
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     locations = list_gbp_locations(headers)
     print(f"Found {len(locations)} non-temple GBP locations.")
+    seen_summaries = set()
     for row in rows:
         category = (row.get("Category") or "").lower()
         is_pharmacy = "pharmacy" in category
@@ -189,6 +190,9 @@ def main():
         )
         base_text = row.get("Caption") or row.get("Description") or row.get("Instagram") or ""
         summary = f"{base_text}\n\n{accred}\nCall/WhatsApp: {phone}\n{cta_url}".strip()
+        if not summary or summary[:80] in seen_summaries:
+            continue
+        seen_summaries.add(summary[:80])
         image_url = extract_drive_image_url(row)
         for loc in locations:
             loc_title = (loc.get("title") or "").lower()
