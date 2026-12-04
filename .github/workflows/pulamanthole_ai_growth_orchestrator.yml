@@ -8,6 +8,8 @@ on:
   schedule:
     # Every hour (UTC). India local time is UTC+05:30.
     - cron: "0 * * * *"
+    # 19:00 IST daily report (13:30 UTC); this run only executes the report step.
+    - cron: "30 13 * * *"
 
 permissions:
   contents: read
@@ -56,26 +58,31 @@ jobs:
         shell: bash
         run: |
           echo "utc_hour=$(date -u +%H)" >> "$GITHUB_OUTPUT"
+          echo "utc_minute=$(date -u +%M)" >> "$GITHUB_OUTPUT"
           echo "utc_weekday=$(date -u +%u)" >> "$GITHUB_OUTPUT"
 
       - name: Prospect research staging (read-only; no new discovery source wired)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow prospect_research --dry-run
 
       - name: CRM verification
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow crm_verification --dry-run
 
       - name: Inbox monitoring (single configured OAuth mailbox; read-only)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow inbox_monitor --dry-run
 
       - name: Follow-up eligibility (approval queue only)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
         run: python -m src.runner --workflow followup_eligibility --dry-run
 
-      - name: Daily management report (18:30 IST hourly slot)
-        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_hour == '13'
+      - name: Daily management report (19:00 IST)
+        if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_hour == '13' && steps.clock.outputs.utc_minute == '30')
         run: python -m src.runner --workflow daily_report --dry-run
 
       - name: Weekly commercial review (Monday 10:30 IST hourly slot)
-        if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_weekday == '1' && steps.clock.outputs.utc_hour == '05')
+        if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_weekday == '1' && steps.clock.outputs.utc_hour == '05' && steps.clock.outputs.utc_minute == '00')
         run: python -m src.runner --workflow weekly_review --dry-run
 
       - name: Explicit no-send guard
