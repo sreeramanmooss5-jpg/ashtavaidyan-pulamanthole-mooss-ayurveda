@@ -19,7 +19,7 @@ The routing manifest is `config/sender_routing.json`; `src/common/sender_routing
 
 - Runs the existing regression tests.
 - Runs existing prospect staging, CRM verification, inbox monitoring and follow-up eligibility routines in read-only mode.
-- Runs daily reporting in the 13:00 UTC slot (18:30 IST) and weekly review on Monday at 05:00 UTC (10:30 IST).
+- Runs daily reporting in the 13:30 UTC slot (19:00 IST) and weekly review on Monday at 05:00 UTC (10:30 IST).
 - Uses the selected pharmacy identity `srdayurveda@gmail.com` as the legacy runner's configured sender context.
 - Explicitly disables external sending. It does not create drafts, send messages, mutate CRM rows, or disable existing workflows.
 
