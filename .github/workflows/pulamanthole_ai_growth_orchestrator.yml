@@ -1,0 +1,98 @@
+name: Pulamanthole Mooss Hourly AI Growth Orchestrator (PREPARED)
+
+# PREPARED ONLY on feat/pulamanthole-zero-touch-orchestrator-prep (PR #7).
+# Existing main-branch workflows remain untouched until cutover approval.
+on:
+  workflow_dispatch: {}
+  schedule:
+    # Single consolidated hourly orchestrator (UTC). India local time is UTC+05:30.
+    - cron: "0 * * * *"
+    # 19:00 IST daily management report window (13:30 UTC).
+    - cron: "30 13 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pulamanthole-mooss-hourly-growth-orchestrator
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Kolkata
+  PYTHONPATH: .
+  B2B_DRY_RUN: "true"
+  B2B_ALLOW_EXTERNAL_SEND: "false"
+  B2B_ALLOW_VERIFIED_SEND: "false"
+  CRM_SPREADSHEET_ID: ${{ secrets.CRM_SPREADSHEET_ID }}
+  GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+  GOOGLE_SERVICE_ACCOUNT_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_B64 }}
+  APPS_SCRIPT_WEBHOOK_URL: ${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}
+  APPS_SCRIPT_TOKEN: ${{ secrets.APPS_SCRIPT_TOKEN }}
+  GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+  GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+  GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+  GMAIL_SENDER_EMAIL: srdayurveda@gmail.com
+
+jobs:
+  hourly-read-only-orchestration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install --disable-pip-version-check -q -r requirements.txt
+
+      - name: Run regression tests
+        run: pytest -q
+
+      - name: Determine scheduled windows
+        id: clock
+        shell: bash
+        run: |
+          echo "utc_hour=$(date -u +%H)" >> "$GITHUB_OUTPUT"
+          echo "utc_minute=$(date -u +%M)" >> "$GITHUB_OUTPUT"
+          echo "utc_weekday=$(date -u +%u)" >> "$GITHUB_OUTPUT"
+
+      - name: Hourly autonomous prospect discovery & qualification (dry-run)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow autonomous_discovery --dry-run
+
+      - name: Hourly prospect research staging (dry-run)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow prospect_research --dry-run
+
+      - name: Hourly Master & Global CRM verification
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow crm_verification --dry-run
+
+      - name: Hourly multi-mailbox inbox monitoring (read-only)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow inbox_monitor --dry-run
+
+      - name: Hourly follow-up eligibility check (approval queue only)
+        if: github.event_name == 'workflow_dispatch' || steps.clock.outputs.utc_minute == '00'
+        run: python -m src.runner --workflow followup_eligibility --dry-run
+
+      - name: Daily management report (19:00 IST / 13:30 UTC)
+        if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_hour == '13' && steps.clock.outputs.utc_minute == '30')
+        run: python -m src.runner --workflow daily_report --dry-run
+
+      - name: Weekly commercial review (Monday 10:30 IST / 05:00 UTC)
+        if: github.event_name == 'workflow_dispatch' || (steps.clock.outputs.utc_weekday == '1' && steps.clock.outputs.utc_hour == '05' && steps.clock.outputs.utc_minute == '00')
+        run: python -m src.runner --workflow weekly_review --dry-run
+
+      - name: Explicit cutover safety guard
+        if: always()
+        shell: bash
+        run: |
+          echo "B2B_DRY_RUN=true"
+          echo "B2B_ALLOW_EXTERNAL_SEND=false"
+          echo "B2B_ALLOW_VERIFIED_SEND=false"
+          echo "Cutover gate active: no external email sent and no main workflows disabled."
