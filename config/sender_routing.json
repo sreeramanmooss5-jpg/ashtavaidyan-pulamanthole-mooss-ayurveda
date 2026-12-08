@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "status": "prepared_not_enforced",
+  "default_sender": null,
+  "routes": {
+    "csr_donations_1000_babies": {
+      "sender": "ayurvedathanalfoundation@gmail.com",
+      "scope": ["CSR", "donations", "institutional grants", "1000 Babies Programme"]
+    },
+    "pharmacy_medicine_b2b": {
+      "sender": "srdayurveda@gmail.com",
+      "scope": ["Ayurveda medicine B2B", "pharmacy", "wholesale", "distribution", "contract manufacturing"]
+    },
+    "hospital_op_clinical_medical_tourism": {
+      "sender": "pulamantholemooss@gmail.com",
+      "scope": ["hospital OP", "doctor associations", "clinical enquiries", "IP enquiries", "medical tourism"]
+    },
+    "internal_administration": {
+      "sender": "sreeramanmooss5@gmail.com",
+      "scope": ["executive reporting", "internal coordination", "human approval escalations"]
+    }
+  },
+  "safety": {
+    "unknown_activity_must_fail_closed": true,
+    "sender_must_be_verified_in_the_originating_gmail_mailbox": true,
+    "no_cross_mailbox_alias_assumption": true,
+    "external_sending_enabled": false,
+    "crm_writes_enabled": false
+  },
+  "implementation_note": "This manifest records the approved sender policy. The current repository dispatcher still uses legacy product-specific routing and a single Gmail OAuth refresh token; this manifest is not yet wired into outbound dispatch or multi-mailbox inbox polling."
+}
