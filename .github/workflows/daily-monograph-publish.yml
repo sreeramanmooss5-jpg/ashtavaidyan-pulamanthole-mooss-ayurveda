@@ -1,0 +1,45 @@
+name: Daily Monograph Compositing & IG Publish
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # ~09:00 AM IST (03:30 UTC)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Composite & validate only without calling IG publish"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pillow & requests
+        run: pip install pillow requests
+
+      - name: Composite logos & stage public assets
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          IG_GRAPH_VERSION: v21.0
+          IG_ACCOUNTS_JSON: ${{ secrets.IG_ACCOUNTS_JSON }}
+          PUBLIC_BASE_URL: "https://raw.githubusercontent.com/${{ github.repository }}/main/assets/published"
+        run: python scripts/composite_and_publish.py
+
+      - name: Commit composited assets & no-repeat ledger
+        run: |
+          git config user.name "pulamanthole-bot"
+          git config user.email "bot@pulamantholemooss.com"
+          git add assets/published state/posted_hashes.json
+          git diff --cached --quiet || git commit -m "chore: stage composited 4:5 monographs [skip ci]"
+          git push
