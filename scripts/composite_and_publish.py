@@ -37,7 +37,7 @@ ACCOUNT_RULES = {
         "footer_phone": None,
     },
     "vedic.bloom": {
-        "mode": "mooss_horizontal",
+        "mode": "mooss_plus_vedic_bloom",
         "footer_phone": None,
     },
     "inherited_clinic": {
@@ -141,12 +141,21 @@ def composite_poster(handle: str, plate_path: Path, out_path: Path) -> None:
         LOGOS_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
         IMG_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
     )
+    vedic_bloom_logo = resolve_asset_path(
+        LOGOS_DIR / "vedic_bloom_logo.jpg",
+        LOGOS_DIR / "vedic_bloom_logo.png",
+        IMG_DIR / "vedic bloom Final Out-01.jpg",
+        IMG_DIR / "vedic_bloom_logo.jpg",
+    )
 
     if mode == "dual_logo_nagercoil":
         paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
         paste_fitted(base, agni_logo, (680, 16, 1044, 114))
     elif mode == "mooss_horizontal":
         paste_fitted(base, mooss_horiz, (36, 18, 620, 112))
+    elif mode == "mooss_plus_vedic_bloom":
+        paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
+        paste_fitted(base, vedic_bloom_logo, (640, 18, 1044, 112))
     elif mode == "mooss_plus_pmic":
         paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
         paste_fitted(base, pmic_logo, (640, 18, 1044, 112))
