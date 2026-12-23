@@ -7,10 +7,11 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-LOGOS_DIR = REPO_ROOT / "assets/logos"
-PLATES_DIR = REPO_ROOT / "assets/plates"
-OUT_DIR = REPO_ROOT / "assets/published"
-STATE_FILE = REPO_ROOT / "state/posted_hashes.json"
+LOGOS_DIR = REPO_ROOT / "assets" / "logos"
+IMG_DIR = REPO_ROOT / "assets" / "img"
+PLATES_DIR = REPO_ROOT / "assets" / "plates"
+OUT_DIR = REPO_ROOT / "assets" / "published"
+STATE_FILE = REPO_ROOT / "state" / "posted_hashes.json"
 
 BANNED_CLAIM_TERMS = ("cure", "100% relief", "guaranteed", "permanent fix", "moossy", "srd ayurveda")
 
@@ -23,13 +24,38 @@ ACCOUNT_RULES = {
         "mode": "temple_exempt",
         "footer_phone": None,
     },
-    "ayurveda_pulamantholemooss": {"mode": "mooss_horizontal", "footer_phone": None},
-    "pulamantholemoosstvm": {"mode": "mooss_horizontal", "footer_phone": None},
-    "mooss.ayurveda": {"mode": "mooss_horizontal", "footer_phone": None},
-    "vedic.bloom": {"mode": "mooss_horizontal", "footer_phone": None},
-    "inherited_clinic": {"mode": "mooss_plus_pmic", "footer_phone": None},
-    "ayurveda_thanal_foundation": {"mode": "mooss_horizontal", "footer_phone": None},
+    "ayurveda_pulamantholemooss": {
+        "mode": "mooss_horizontal",
+        "footer_phone": None,
+    },
+    "pulamantholemoosstvm": {
+        "mode": "mooss_horizontal",
+        "footer_phone": None,
+    },
+    "mooss.ayurveda": {
+        "mode": "mooss_horizontal",
+        "footer_phone": None,
+    },
+    "vedic.bloom": {
+        "mode": "mooss_horizontal",
+        "footer_phone": None,
+    },
+    "inherited_clinic": {
+        "mode": "mooss_plus_pmic",
+        "footer_phone": None,
+    },
+    "ayurveda_thanal_foundation": {
+        "mode": "mooss_horizontal",
+        "footer_phone": None,
+    },
 }
+
+
+def resolve_asset_path(*candidates: Path) -> Path:
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate
+    return candidates[0]
 
 
 def sha256_file(path: Path) -> str:
@@ -40,7 +66,6 @@ def load_state() -> dict:
     if STATE_FILE.exists():
         return json.loads(STATE_FILE.read_text())
     return {"hashes": [], "topics": {}}
-
 
 
 ALLOWED_LAYOUT_GRIDS = (
@@ -67,6 +92,7 @@ def validate_provenance_and_layout(item: dict, state: dict, handle: str) -> None
     if last_grids.get(handle) == layout_grid:
         raise ValueError(f"Consecutive duplicate layout_grid '{layout_grid}' blocked for {handle}")
     last_grids[handle] = layout_grid
+
 
 def validate_caption(caption: str, mode: str) -> None:
     lower = caption.lower()
@@ -102,9 +128,19 @@ def composite_poster(handle: str, plate_path: Path, out_path: Path) -> None:
         header_bar = Image.new("RGBA", (1080, 130), (248, 245, 238, 235))
         base.alpha_composite(header_bar, (0, 0))
 
-    mooss_horiz = LOGOS_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png"
-    agni_logo = LOGOS_DIR / "agni_ayurveda_hospital_logo.jpg"
-    pmic_logo = LOGOS_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png"
+    mooss_horiz = resolve_asset_path(
+        LOGOS_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
+        IMG_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
+    )
+    agni_logo = resolve_asset_path(
+        LOGOS_DIR / "agni_ayurveda_hospital_logo.jpg",
+        IMG_DIR / "agni_ayurveda_hospital_logo.jpg",
+        IMG_DIR / "agni ayurveda hospital logo.jpg",
+    )
+    pmic_logo = resolve_asset_path(
+        LOGOS_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
+        IMG_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
+    )
 
     if mode == "dual_logo_nagercoil":
         paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
@@ -164,10 +200,14 @@ def main() -> None:
         rule = ACCOUNT_RULES.get(handle, {"mode": "mooss_horizontal", "footer_phone": None})
         topic = item["topic"]
         caption = item["caption"]
-        plate_path = PLATES_DIR / item["plate_file"]
+        plate_path = resolve_asset_path(
+            PLATES_DIR / item["plate_file"],
+            IMG_DIR / item["plate_file"],
+        )
 
         validate_provenance_and_layout(item, state, handle)
         validate_caption(caption, rule["mode"])
+
         used_topics = state["topics"].setdefault(handle, [])
         if topic in used_topics:
             print(f"SKIP {handle}: repeat topic '{topic}'")
@@ -198,8 +238,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as exc:
-        print(f"ERROR: {exc}", file=sys.stderr)
-        sys.exit(1)
+    main()
