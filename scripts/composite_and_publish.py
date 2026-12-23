@@ -58,6 +58,52 @@ def resolve_asset_path(*candidates: Path) -> Path:
     return candidates[0]
 
 
+def get_required_logos(mode: str) -> list[Path]:
+    mooss_horiz = resolve_asset_path(
+        LOGOS_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
+        IMG_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
+    )
+    agni_logo = resolve_asset_path(
+        LOGOS_DIR / "agni_ayurveda_hospital_logo.jpg",
+        IMG_DIR / "agni_ayurveda_hospital_logo.jpg",
+        IMG_DIR / "agni ayurveda hospital logo.jpg",
+    )
+    pmic_logo = resolve_asset_path(
+        LOGOS_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
+        IMG_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
+    )
+    vedic_bloom_logo = resolve_asset_path(
+        LOGOS_DIR / "vedic_bloom_logo.jpg",
+        LOGOS_DIR / "vedic_bloom_logo.png",
+        IMG_DIR / "vedic bloom Final Out-01.jpg",
+        IMG_DIR / "vedic_bloom_logo.jpg",
+    )
+
+    if mode == "dual_logo_nagercoil":
+        return [mooss_horiz, agni_logo]
+    if mode == "mooss_horizontal":
+        return [mooss_horiz]
+    if mode == "mooss_plus_vedic_bloom":
+        return [mooss_horiz, vedic_bloom_logo]
+    if mode == "mooss_plus_pmic":
+        return [mooss_horiz, pmic_logo]
+    if mode == "temple_exempt":
+        return []
+    raise ValueError(f"Unsupported logo mode: {mode}")
+
+
+def validate_logo_rules_for_account(handle: str, rule: dict) -> None:
+    mode = rule["mode"]
+    required_logos = get_required_logos(mode)
+    missing = [str(p) for p in required_logos if not p.exists()]
+    if missing:
+        raise FileNotFoundError(
+            f"Logo gate failed for {handle} (mode={mode}): missing {', '.join(missing)}"
+        )
+    if mode == "dual_logo_nagercoil" and not rule.get("footer_phone"):
+        raise ValueError(f"Logo gate failed for {handle}: missing Nagercoil footer phone")
+
+
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -121,6 +167,7 @@ def paste_fitted(canvas: Image.Image, logo_path: Path, box: tuple[int, int, int,
 
 def composite_poster(handle: str, plate_path: Path, out_path: Path) -> None:
     rule = ACCOUNT_RULES.get(handle, {"mode": "mooss_horizontal", "footer_phone": None})
+    validate_logo_rules_for_account(handle, rule)
     base = Image.open(plate_path).convert("RGBA").resize((1080, 1350), Image.Resampling.LANCZOS)
 
     mode = rule["mode"]
@@ -128,37 +175,19 @@ def composite_poster(handle: str, plate_path: Path, out_path: Path) -> None:
         header_bar = Image.new("RGBA", (1080, 130), (248, 245, 238, 235))
         base.alpha_composite(header_bar, (0, 0))
 
-    mooss_horiz = resolve_asset_path(
-        LOGOS_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
-        IMG_DIR / "Official_Logo_Pulamanthole_Mooss_Horizontal_Transparent.png",
-    )
-    agni_logo = resolve_asset_path(
-        LOGOS_DIR / "agni_ayurveda_hospital_logo.jpg",
-        IMG_DIR / "agni_ayurveda_hospital_logo.jpg",
-        IMG_DIR / "agni ayurveda hospital logo.jpg",
-    )
-    pmic_logo = resolve_asset_path(
-        LOGOS_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
-        IMG_DIR / "Official_Logo_PMIC_Inherited_Horizontal_DarkBG.png",
-    )
-    vedic_bloom_logo = resolve_asset_path(
-        LOGOS_DIR / "vedic_bloom_logo.jpg",
-        LOGOS_DIR / "vedic_bloom_logo.png",
-        IMG_DIR / "vedic bloom Final Out-01.jpg",
-        IMG_DIR / "vedic_bloom_logo.jpg",
-    )
+    required_logos = get_required_logos(mode)
 
     if mode == "dual_logo_nagercoil":
-        paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
-        paste_fitted(base, agni_logo, (680, 16, 1044, 114))
+        paste_fitted(base, required_logos[0], (36, 18, 520, 112))
+        paste_fitted(base, required_logos[1], (680, 16, 1044, 114))
     elif mode == "mooss_horizontal":
-        paste_fitted(base, mooss_horiz, (36, 18, 620, 112))
+        paste_fitted(base, required_logos[0], (36, 18, 620, 112))
     elif mode == "mooss_plus_vedic_bloom":
-        paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
-        paste_fitted(base, vedic_bloom_logo, (640, 18, 1044, 112))
+        paste_fitted(base, required_logos[0], (36, 18, 520, 112))
+        paste_fitted(base, required_logos[1], (640, 18, 1044, 112))
     elif mode == "mooss_plus_pmic":
-        paste_fitted(base, mooss_horiz, (36, 18, 520, 112))
-        paste_fitted(base, pmic_logo, (640, 18, 1044, 112))
+        paste_fitted(base, required_logos[0], (36, 18, 520, 112))
+        paste_fitted(base, required_logos[1], (640, 18, 1044, 112))
     elif mode == "temple_exempt":
         pass
 
@@ -201,12 +230,18 @@ def main() -> None:
     base_url = os.environ["PUBLIC_BASE_URL"]
     accounts = json.loads(os.environ.get("IG_ACCOUNTS_JSON", "[]"))
 
+    # Pre-flight logo rule check for all configured accounts before any compositing or publishing
+    for handle, rule in ACCOUNT_RULES.items():
+        validate_logo_rules_for_account(handle, rule)
+
     state = load_state()
     seen_hashes = set(state["hashes"])
 
     for item in accounts:
         handle = item["handle"]
         rule = ACCOUNT_RULES.get(handle, {"mode": "mooss_horizontal", "footer_phone": None})
+        validate_logo_rules_for_account(handle, rule)
+
         topic = item["topic"]
         caption = item["caption"]
         plate_path = resolve_asset_path(
