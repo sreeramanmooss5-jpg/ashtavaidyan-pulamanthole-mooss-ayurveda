@@ -2107,7 +2107,9 @@
     "ml_headline": "What defines an Ashtavaidya in Malabar medical history",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): What defines an Ashtavaidya in Malabar medical history. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "What defines an Ashtavaidya in Malabar medical history.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D01",
@@ -2124,7 +2126,9 @@
     "ml_headline": "Did you know: early brain wiring and responsive care",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Did you know: early brain wiring and responsive care. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Did you know: early brain wiring and responsive care.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D01",
@@ -2141,7 +2145,9 @@
     "ml_headline": "Understanding natural beauty beyond filters",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Understanding natural beauty beyond filters. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Understanding natural beauty beyond filters.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D01",
@@ -2158,7 +2164,9 @@
     "ml_headline": "Ananthapuri historical memory and civic identity",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Ananthapuri historical memory and civic identity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ananthapuri historical memory and civic identity.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D01",
@@ -2175,7 +2183,9 @@
     "ml_headline": "Kottar historical trade roots and Nagercoil identity",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Kottar historical trade roots and Nagercoil identity. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Kottar historical trade roots and Nagercoil identity.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D01",
@@ -2192,7 +2202,9 @@
     "ml_headline": "Ayurveda Thanal Foundation: non-profit care mission",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Ayurveda Thanal Foundation: non-profit care mission. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ayurveda Thanal Foundation: non-profit care mission.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D01",
@@ -2209,7 +2221,9 @@
     "ml_headline": "Sarvaroga Nivarana temple heritage and calm reflection",
     "en_summary": "Day 1 (Heritage & Curiosity Foundation): Sarvaroga Nivarana temple heritage and calm reflection. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sarvaroga Nivarana temple heritage and calm reflection.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D02",
@@ -2226,7 +2240,9 @@
     "ml_headline": "Origin and governance of the Ashtavaidya tradition",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Origin and governance of the Ashtavaidya tradition. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Origin and governance of the Ashtavaidya tradition.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D02",
@@ -2243,7 +2259,9 @@
     "ml_headline": "Speech and language milestones across early childhood",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Speech and language milestones across early childhood. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Speech and language milestones across early childhood.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D02",
@@ -2260,7 +2278,9 @@
     "ml_headline": "Skin barrier structure and transepidermal water loss",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Skin barrier structure and transepidermal water loss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Skin barrier structure and transepidermal water loss.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D02",
@@ -2277,7 +2297,9 @@
     "ml_headline": "Travancore heritage of education and public health",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Travancore heritage of education and public health. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Travancore heritage of education and public health.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D02",
@@ -2294,7 +2316,9 @@
     "ml_headline": "Travancore-Kanyakumari cultural and ecological ties",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Travancore-Kanyakumari cultural and ecological ties. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Travancore-Kanyakumari cultural and ecological ties.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D02",
@@ -2311,7 +2335,9 @@
     "ml_headline": "1000 Kunjungalukku Jeevaninte Vagdanam overview",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): 1000 Kunjungalukku Jeevaninte Vagdanam overview. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "1000 Kunjungalukku Jeevaninte Vagdanam overview.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D02",
@@ -2328,7 +2354,9 @@
     "ml_headline": "Sacred groves and ecological memory in Kerala",
     "en_summary": "Day 2 (Heritage & Curiosity Foundation): Sacred groves and ecological memory in Kerala. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sacred groves and ecological memory in Kerala.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D03",
@@ -2345,7 +2373,9 @@
     "ml_headline": "Pulamanthole Mana heritage and manuscript stewardship",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Pulamanthole Mana heritage and manuscript stewardship. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pulamanthole Mana heritage and manuscript stewardship.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D03",
@@ -2362,7 +2392,9 @@
     "ml_headline": "Motor and sensory development in everyday play",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Motor and sensory development in everyday play. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Motor and sensory development in everyday play.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D03",
@@ -2379,7 +2411,9 @@
     "ml_headline": "Hair growth cycles: shedding vs. thinning",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Hair growth cycles: shedding vs. thinning. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Hair growth cycles: shedding vs. thinning.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D03",
@@ -2396,7 +2430,9 @@
     "ml_headline": "Ayurveda pedagogy in southern Kerala",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Ayurveda pedagogy in southern Kerala. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ayurveda pedagogy in southern Kerala.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D03",
@@ -2413,7 +2449,9 @@
     "ml_headline": "Spice and medicinal plant heritage of southern tips",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Spice and medicinal plant heritage of southern tips. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Spice and medicinal plant heritage of southern tips.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D03",
@@ -2430,7 +2468,9 @@
     "ml_headline": "Why early family support reduces long-term barriers",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Why early family support reduces long-term barriers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Why early family support reduces long-term barriers.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D03",
@@ -2447,7 +2487,9 @@
     "ml_headline": "Architectural quietude and seasonal observance",
     "en_summary": "Day 3 (Heritage & Curiosity Foundation): Architectural quietude and seasonal observance. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Architectural quietude and seasonal observance.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D04",
@@ -2464,7 +2506,9 @@
     "ml_headline": "Preserving 79 rare hereditary manuscripts ethically",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): Preserving 79 rare hereditary manuscripts ethically. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Preserving 79 rare hereditary manuscripts ethically.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D04",
@@ -2481,7 +2525,9 @@
     "ml_headline": "Parent-child interaction and co-regulation",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): Parent-child interaction and co-regulation. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Parent-child interaction and co-regulation.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D04",
@@ -2498,7 +2544,9 @@
     "ml_headline": "Sleep, stress, and nutrition in skin clarity",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): Sleep, stress, and nutrition in skin clarity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Sleep, stress, and nutrition in skin clarity.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D04",
@@ -2515,7 +2563,9 @@
     "ml_headline": "How Ashtavaidya lineage connects to Trivandrum",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): How Ashtavaidya lineage connects to Trivandrum. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "How Ashtavaidya lineage connects to Trivandrum.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D04",
@@ -2532,7 +2582,9 @@
     "ml_headline": "How Ashtavaidya methodology meets Kottar traditions",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): How Ashtavaidya methodology meets Kottar traditions. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "How Ashtavaidya methodology meets Kottar traditions.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D04",
@@ -2549,7 +2601,9 @@
     "ml_headline": "Ethical fundraising and transparent community aid",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): Ethical fundraising and transparent community aid. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ethical fundraising and transparent community aid.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D04",
@@ -2566,7 +2620,9 @@
     "ml_headline": "Community harmony and non-commercial stewardship",
     "en_summary": "Day 4 (Heritage & Curiosity Foundation): Community harmony and non-commercial stewardship. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Community harmony and non-commercial stewardship.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D05",
@@ -2583,7 +2639,9 @@
     "ml_headline": "The eight branches (Ashtanga) of Ayurveda explained",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): The eight branches (Ashtanga) of Ayurveda explained. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "The eight branches (Ashtanga) of Ayurveda explained.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D05",
@@ -2600,7 +2658,9 @@
     "ml_headline": "Notice, do not panic: early developmental signals",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Notice, do not panic: early developmental signals. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Notice, do not panic: early developmental signals.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D05",
@@ -2617,7 +2677,9 @@
     "ml_headline": "Did you know: over-exfoliation disrupts barrier lipids",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Did you know: over-exfoliation disrupts barrier lipids. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Did you know: over-exfoliation disrupts barrier lipids.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D05",
@@ -2634,7 +2696,9 @@
     "ml_headline": "Coastal and Western Ghats microclimates in daily health",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Coastal and Western Ghats microclimates in daily health. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Coastal and Western Ghats microclimates in daily health.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D05",
@@ -2651,7 +2715,9 @@
     "ml_headline": "Coastal humidity and commuter joint stiffness",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Coastal humidity and commuter joint stiffness. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Coastal humidity and commuter joint stiffness.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D05",
@@ -2668,7 +2734,9 @@
     "ml_headline": "Bridging rural access without compromising standards",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Bridging rural access without compromising standards. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Bridging rural access without compromising standards.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D05",
@@ -2685,7 +2753,9 @@
     "ml_headline": "Documented history vs. oral temple legends",
     "en_summary": "Day 5 (Heritage & Curiosity Foundation): Documented history vs. oral temple legends. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Documented history vs. oral temple legends.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D06",
@@ -2702,7 +2772,9 @@
     "ml_headline": "Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D06",
@@ -2719,7 +2791,9 @@
     "ml_headline": "Autism Spectrum Disorder (ASD) in simple language",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Autism Spectrum Disorder (ASD) in simple language. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Autism Spectrum Disorder (ASD) in simple language.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D06",
@@ -2736,7 +2810,9 @@
     "ml_headline": "Myth vs. fact: acne is not just poor hygiene",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Myth vs. fact: acne is not just poor hygiene. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: acne is not just poor hygiene.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D06",
@@ -2753,7 +2829,9 @@
     "ml_headline": "Capital desk posture and cervical/lumbar strain",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Capital desk posture and cervical/lumbar strain. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Capital desk posture and cervical/lumbar strain.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D06",
@@ -2770,7 +2848,9 @@
     "ml_headline": "Myth vs. fact: kitchen spices vs. clinical dosing",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Myth vs. fact: kitchen spices vs. clinical dosing. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Myth vs. fact: kitchen spices vs. clinical dosing.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D06",
@@ -2787,7 +2867,9 @@
     "ml_headline": "Caregiver education workshops across Malappuram",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Caregiver education workshops across Malappuram. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Caregiver education workshops across Malappuram.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D06",
@@ -2804,7 +2886,9 @@
     "ml_headline": "Respectful visitor etiquette and seasonal stillness",
     "en_summary": "Day 6 (Heritage & Curiosity Foundation): Respectful visitor etiquette and seasonal stillness. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Respectful visitor etiquette and seasonal stillness.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D07",
@@ -2821,7 +2905,9 @@
     "ml_headline": "Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D07",
@@ -2838,7 +2924,9 @@
     "ml_headline": "Cerebral Palsy (CP): posture, tone, and early review",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Cerebral Palsy (CP): posture, tone, and early review. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Cerebral Palsy (CP): posture, tone, and early review.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D07",
@@ -2855,7 +2943,9 @@
     "ml_headline": "Pigmentation and uneven tone: sun and inflammation",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Pigmentation and uneven tone: sun and inflammation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pigmentation and uneven tone: sun and inflammation.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D07",
@@ -2872,7 +2962,9 @@
     "ml_headline": "Monsoon humidity and joint comfort literacy",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Monsoon humidity and joint comfort literacy. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Monsoon humidity and joint comfort literacy.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D07",
@@ -2889,7 +2981,9 @@
     "ml_headline": "Prescription rule: Dasamoolarishtam under doctor guidance",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Prescription rule: Dasamoolarishtam under doctor guidance. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Prescription rule: Dasamoolarishtam under doctor guidance.\n\nNarrative stage: Heritage & Curiosity Foundation. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D07",
@@ -2906,7 +3000,9 @@
     "ml_headline": "Responsible medicine governance in charitable drives",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Responsible medicine governance in charitable drives. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Responsible medicine governance in charitable drives.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D07",
@@ -2923,7 +3019,9 @@
     "ml_headline": "Preserving living cultural memory without branding",
     "en_summary": "Day 7 (Heritage & Curiosity Foundation): Preserving living cultural memory without branding. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Preserving living cultural memory without branding.\n\nNarrative stage: Heritage & Curiosity Foundation. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D08",
@@ -2940,7 +3038,9 @@
     "ml_headline": "Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D08",
@@ -2957,7 +3057,9 @@
     "ml_headline": "Speech delay and global developmental delay basics",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Speech delay and global developmental delay basics. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Speech delay and global developmental delay basics.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D08",
@@ -2974,7 +3076,9 @@
     "ml_headline": "Sensitive and reactive skin in humid climates",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Sensitive and reactive skin in humid climates. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Sensitive and reactive skin in humid climates.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D08",
@@ -2991,7 +3095,9 @@
     "ml_headline": "Myth vs. fact: herbal teas vs. physician evaluation",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Myth vs. fact: herbal teas vs. physician evaluation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: herbal teas vs. physician evaluation.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D08",
@@ -3008,7 +3114,9 @@
     "ml_headline": "Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D08",
@@ -3025,7 +3133,9 @@
     "ml_headline": "Partnering with local schools and health workers",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Partnering with local schools and health workers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Partnering with local schools and health workers.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D08",
@@ -3042,7 +3152,9 @@
     "ml_headline": "Evening reflection and mindful pacing",
     "en_summary": "Day 8 (Classical Lens & Evidence Literacy): Evening reflection and mindful pacing. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Evening reflection and mindful pacing.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D09",
@@ -3059,7 +3171,9 @@
     "ml_headline": "Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D09",
@@ -3076,7 +3190,9 @@
     "ml_headline": "ADHD and sensory processing differences at school",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): ADHD and sensory processing differences at school. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "ADHD and sensory processing differences at school.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D09",
@@ -3093,7 +3209,9 @@
     "ml_headline": "Scalp health and dandruff vs. dry flaking",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): Scalp health and dandruff vs. dry flaking. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Scalp health and dandruff vs. dry flaking.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D09",
@@ -3110,7 +3228,9 @@
     "ml_headline": "Responsible medicine boundaries in household care",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): Responsible medicine boundaries in household care. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Responsible medicine boundaries in household care.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D09",
@@ -3127,7 +3247,9 @@
     "ml_headline": "First-visit checklist at Agni Ayurveda Hospital Nagercoil",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): First-visit checklist at Agni Ayurveda Hospital Nagercoil. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "First-visit checklist at Agni Ayurveda Hospital Nagercoil.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D09",
@@ -3144,7 +3266,9 @@
     "ml_headline": "Documenting community impact with dignity",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): Documenting community impact with dignity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Documenting community impact with dignity.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D09",
@@ -3161,7 +3285,9 @@
     "ml_headline": "Regional heritage continuity across generations",
     "en_summary": "Day 9 (Classical Lens & Evidence Literacy): Regional heritage continuity across generations. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Regional heritage continuity across generations.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D10",
@@ -3178,7 +3304,9 @@
     "ml_headline": "Agni, Srotas, and Samprapti in plain language",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Agni, Srotas, and Samprapti in plain language. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Agni, Srotas, and Samprapti in plain language.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D10",
@@ -3195,7 +3323,9 @@
     "ml_headline": "Learning difficulties and executive-function support",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Learning difficulties and executive-function support. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Learning difficulties and executive-function support.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D10",
@@ -3212,7 +3342,9 @@
     "ml_headline": "Classical Ayurvedic botanicals: suitability and limits",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Classical Ayurvedic botanicals: suitability and limits. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Classical Ayurvedic botanicals: suitability and limits.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D10",
@@ -3229,7 +3361,9 @@
     "ml_headline": "Introducing the Pulamanthole Mooss Trivandrum centre",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Introducing the Pulamanthole Mooss Trivandrum centre. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Introducing the Pulamanthole Mooss Trivandrum centre.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D10",
@@ -3246,7 +3380,9 @@
     "ml_headline": "Screening before Panchakarma and external therapies",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Screening before Panchakarma and external therapies. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Screening before Panchakarma and external therapies.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D10",
@@ -3263,7 +3399,9 @@
     "ml_headline": "Saveable family screening checklist for parents",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Saveable family screening checklist for parents. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Saveable family screening checklist for parents.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D10",
@@ -3280,7 +3418,9 @@
     "ml_headline": "Saveable temple-heritage reading notes",
     "en_summary": "Day 10 (Classical Lens & Evidence Literacy): Saveable temple-heritage reading notes. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Saveable temple-heritage reading notes.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D11",
@@ -3297,7 +3437,9 @@
     "ml_headline": "Myth vs. fact: Ayurveda is not instant self-medication",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Myth vs. fact: Ayurveda is not instant self-medication. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: Ayurveda is not instant self-medication.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D11",
@@ -3314,7 +3456,9 @@
     "ml_headline": "Multidisciplinary care: SLP, OT, PT, and special education",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Multidisciplinary care: SLP, OT, PT, and special education. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Multidisciplinary care: SLP, OT, PT, and special education.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D11",
@@ -3331,7 +3475,9 @@
     "ml_headline": "Abhyanga-inspired relaxation vs. clinical cosmetology",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Abhyanga-inspired relaxation vs. clinical cosmetology. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Abhyanga-inspired relaxation vs. clinical cosmetology.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D11",
@@ -3348,7 +3494,9 @@
     "ml_headline": "What to bring to your first Trivandrum consultation",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): What to bring to your first Trivandrum consultation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "What to bring to your first Trivandrum consultation.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D11",
@@ -3365,7 +3513,9 @@
     "ml_headline": "Care line +91 73050 60773 routing and consultation hours",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Care line +91 73050 60773 routing and consultation hours. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Care line +91 73050 60773 routing and consultation hours.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D11",
@@ -3382,7 +3532,9 @@
     "ml_headline": "Ayurveda Thanal Foundation: non-profit care mission",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Ayurveda Thanal Foundation: non-profit care mission. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ayurveda Thanal Foundation: non-profit care mission.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D11",
@@ -3399,7 +3551,9 @@
     "ml_headline": "Sarvaroga Nivarana temple heritage and calm reflection",
     "en_summary": "Day 11 (Classical Lens & Evidence Literacy): Sarvaroga Nivarana temple heritage and calm reflection. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sarvaroga Nivarana temple heritage and calm reflection.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D12",
@@ -3416,7 +3570,9 @@
     "ml_headline": "Prescription governance: Dasamoolarishtam is doctor-prescribed only",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): Prescription governance: Dasamoolarishtam is doctor-prescribed only. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Prescription governance: Dasamoolarishtam is doctor-prescribed only.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D12",
@@ -3433,7 +3589,9 @@
     "ml_headline": "Where supportive Ayurveda complements rehabilitation",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): Where supportive Ayurveda complements rehabilitation. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Where supportive Ayurveda complements rehabilitation.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D12",
@@ -3450,7 +3608,9 @@
     "ml_headline": "Patch-testing and avoiding unverified fairness creams",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): Patch-testing and avoiding unverified fairness creams. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Patch-testing and avoiding unverified fairness creams.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D12",
@@ -3467,7 +3627,9 @@
     "ml_headline": "OP triage, screening, and referral continuity",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): OP triage, screening, and referral continuity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "OP triage, screening, and referral continuity.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D12",
@@ -3484,7 +3646,9 @@
     "ml_headline": "Post-travel and heat-hydration habits in Nagercoil",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): Post-travel and heat-hydration habits in Nagercoil. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Post-travel and heat-hydration habits in Nagercoil.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D12",
@@ -3501,7 +3665,9 @@
     "ml_headline": "1000 Kunjungalukku Jeevaninte Vagdanam overview",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): 1000 Kunjungalukku Jeevaninte Vagdanam overview. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "1000 Kunjungalukku Jeevaninte Vagdanam overview.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D12",
@@ -3518,7 +3684,9 @@
     "ml_headline": "Sacred groves and ecological memory in Kerala",
     "en_summary": "Day 12 (Classical Lens & Evidence Literacy): Sacred groves and ecological memory in Kerala. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sacred groves and ecological memory in Kerala.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D13",
@@ -3535,7 +3703,9 @@
     "ml_headline": "Seasonal Ritucharya and dietary restraint",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Seasonal Ritucharya and dietary restraint. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Seasonal Ritucharya and dietary restraint.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D13",
@@ -3552,7 +3722,9 @@
     "ml_headline": "Pediatric external care boundaries: Chemparathyadi keram context",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Pediatric external care boundaries: Chemparathyadi keram context. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Pediatric external care boundaries: Chemparathyadi keram context.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D13",
@@ -3569,7 +3741,9 @@
     "ml_headline": "Minimalist AM/PM barrier-first routines",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Minimalist AM/PM barrier-first routines. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Minimalist AM/PM barrier-first routines.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D13",
@@ -3586,7 +3760,9 @@
     "ml_headline": "Consent-led community talks with local historians",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Consent-led community talks with local historians. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Consent-led community talks with local historians.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D13",
@@ -3603,7 +3779,9 @@
     "ml_headline": "Elder mobility and caregiver support in Kanyakumari",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Elder mobility and caregiver support in Kanyakumari. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Elder mobility and caregiver support in Kanyakumari.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D13",
@@ -3620,7 +3798,9 @@
     "ml_headline": "Why early family support reduces long-term barriers",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Why early family support reduces long-term barriers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Why early family support reduces long-term barriers.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D13",
@@ -3637,7 +3817,9 @@
     "ml_headline": "Architectural quietude and seasonal observance",
     "en_summary": "Day 13 (Classical Lens & Evidence Literacy): Architectural quietude and seasonal observance. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Architectural quietude and seasonal observance.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D14",
@@ -3654,7 +3836,9 @@
     "ml_headline": "Before Panchakarma: Purvakarma and medical screening",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Before Panchakarma: Purvakarma and medical screening. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Before Panchakarma: Purvakarma and medical screening.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D14",
@@ -3671,7 +3855,9 @@
     "ml_headline": "Separating established evidence from online claims",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Separating established evidence from online claims. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Separating established evidence from online claims.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D14",
@@ -3688,7 +3874,9 @@
     "ml_headline": "Consultation mapping and realistic timelines",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Consultation mapping and realistic timelines. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Consultation mapping and realistic timelines.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D14",
@@ -3705,7 +3893,9 @@
     "ml_headline": "Seasonal kitchen habits for capital households",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Seasonal kitchen habits for capital households. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Seasonal kitchen habits for capital households.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D14",
@@ -3722,7 +3912,9 @@
     "ml_headline": "Consent-led local awareness initiatives",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Consent-led local awareness initiatives. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Consent-led local awareness initiatives.\n\nNarrative stage: Classical Lens & Evidence Literacy. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D14",
@@ -3739,7 +3931,9 @@
     "ml_headline": "Ethical fundraising and transparent community aid",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Ethical fundraising and transparent community aid. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ethical fundraising and transparent community aid.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D14",
@@ -3756,7 +3950,9 @@
     "ml_headline": "Community harmony and non-commercial stewardship",
     "en_summary": "Day 14 (Classical Lens & Evidence Literacy): Community harmony and non-commercial stewardship. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Community harmony and non-commercial stewardship.\n\nNarrative stage: Classical Lens & Evidence Literacy. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D15",
@@ -3773,7 +3969,9 @@
     "ml_headline": "Inside the pharmacy: 300+ annual preparations and batch checks",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Inside the pharmacy: 300+ annual preparations and batch checks. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Inside the pharmacy: 300+ annual preparations and batch checks.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D15",
@@ -3790,7 +3988,9 @@
     "ml_headline": "Caregiver pacing and family-centred goal setting",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Caregiver pacing and family-centred goal setting. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Caregiver pacing and family-centred goal setting.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D15",
@@ -3807,7 +4007,9 @@
     "ml_headline": "Long-term seasonal maintenance at Vedic Bloom",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Long-term seasonal maintenance at Vedic Bloom. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Long-term seasonal maintenance at Vedic Bloom.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D15",
@@ -3824,7 +4026,9 @@
     "ml_headline": "Saveable 30-day routine review for Trivandrum families",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Saveable 30-day routine review for Trivandrum families. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Saveable 30-day routine review for Trivandrum families.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D15",
@@ -3841,7 +4045,9 @@
     "ml_headline": "Saveable Nagercoil seasonal care guide",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Saveable Nagercoil seasonal care guide. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Saveable Nagercoil seasonal care guide.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D15",
@@ -3858,7 +4064,9 @@
     "ml_headline": "Bridging rural access without compromising standards",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Bridging rural access without compromising standards. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Bridging rural access without compromising standards.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D15",
@@ -3875,7 +4083,9 @@
     "ml_headline": "Documented history vs. oral temple legends",
     "en_summary": "Day 15 (Conditions, Pathways & Responsible Boundaries): Documented history vs. oral temple legends. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Documented history vs. oral temple legends.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D16",
@@ -3892,7 +4102,9 @@
     "ml_headline": "What defines an Ashtavaidya in Malabar medical history",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): What defines an Ashtavaidya in Malabar medical history. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "What defines an Ashtavaidya in Malabar medical history.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D16",
@@ -3909,7 +4121,9 @@
     "ml_headline": "Did you know: early brain wiring and responsive care",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Did you know: early brain wiring and responsive care. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Did you know: early brain wiring and responsive care.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D16",
@@ -3926,7 +4140,9 @@
     "ml_headline": "Understanding natural beauty beyond filters",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Understanding natural beauty beyond filters. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Understanding natural beauty beyond filters.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D16",
@@ -3943,7 +4159,9 @@
     "ml_headline": "Ananthapuri historical memory and civic identity",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Ananthapuri historical memory and civic identity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ananthapuri historical memory and civic identity.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D16",
@@ -3960,7 +4178,9 @@
     "ml_headline": "Kottar historical trade roots and Nagercoil identity",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Kottar historical trade roots and Nagercoil identity. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Kottar historical trade roots and Nagercoil identity.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D16",
@@ -3977,7 +4197,9 @@
     "ml_headline": "Caregiver education workshops across Malappuram",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Caregiver education workshops across Malappuram. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Caregiver education workshops across Malappuram.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D16",
@@ -3994,7 +4216,9 @@
     "ml_headline": "Respectful visitor etiquette and seasonal stillness",
     "en_summary": "Day 16 (Conditions, Pathways & Responsible Boundaries): Respectful visitor etiquette and seasonal stillness. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Respectful visitor etiquette and seasonal stillness.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D17",
@@ -4011,7 +4235,9 @@
     "ml_headline": "Origin and governance of the Ashtavaidya tradition",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Origin and governance of the Ashtavaidya tradition. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Origin and governance of the Ashtavaidya tradition.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D17",
@@ -4028,7 +4254,9 @@
     "ml_headline": "Speech and language milestones across early childhood",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Speech and language milestones across early childhood. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Speech and language milestones across early childhood.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D17",
@@ -4045,7 +4273,9 @@
     "ml_headline": "Skin barrier structure and transepidermal water loss",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Skin barrier structure and transepidermal water loss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Skin barrier structure and transepidermal water loss.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D17",
@@ -4062,7 +4292,9 @@
     "ml_headline": "Travancore heritage of education and public health",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Travancore heritage of education and public health. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Travancore heritage of education and public health.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D17",
@@ -4079,7 +4311,9 @@
     "ml_headline": "Travancore-Kanyakumari cultural and ecological ties",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Travancore-Kanyakumari cultural and ecological ties. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Travancore-Kanyakumari cultural and ecological ties.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D17",
@@ -4096,7 +4330,9 @@
     "ml_headline": "Responsible medicine governance in charitable drives",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Responsible medicine governance in charitable drives. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Responsible medicine governance in charitable drives.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D17",
@@ -4113,7 +4349,9 @@
     "ml_headline": "Preserving living cultural memory without branding",
     "en_summary": "Day 17 (Conditions, Pathways & Responsible Boundaries): Preserving living cultural memory without branding. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Preserving living cultural memory without branding.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D18",
@@ -4130,7 +4368,9 @@
     "ml_headline": "Pulamanthole Mana heritage and manuscript stewardship",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Pulamanthole Mana heritage and manuscript stewardship. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pulamanthole Mana heritage and manuscript stewardship.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D18",
@@ -4147,7 +4387,9 @@
     "ml_headline": "Motor and sensory development in everyday play",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Motor and sensory development in everyday play. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Motor and sensory development in everyday play.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D18",
@@ -4164,7 +4406,9 @@
     "ml_headline": "Hair growth cycles: shedding vs. thinning",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Hair growth cycles: shedding vs. thinning. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Hair growth cycles: shedding vs. thinning.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D18",
@@ -4181,7 +4425,9 @@
     "ml_headline": "Ayurveda pedagogy in southern Kerala",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Ayurveda pedagogy in southern Kerala. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ayurveda pedagogy in southern Kerala.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D18",
@@ -4198,7 +4444,9 @@
     "ml_headline": "Spice and medicinal plant heritage of southern tips",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Spice and medicinal plant heritage of southern tips. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Spice and medicinal plant heritage of southern tips.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D18",
@@ -4215,7 +4463,9 @@
     "ml_headline": "Partnering with local schools and health workers",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Partnering with local schools and health workers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Partnering with local schools and health workers.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D18",
@@ -4232,7 +4482,9 @@
     "ml_headline": "Evening reflection and mindful pacing",
     "en_summary": "Day 18 (Conditions, Pathways & Responsible Boundaries): Evening reflection and mindful pacing. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Evening reflection and mindful pacing.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D19",
@@ -4249,7 +4501,9 @@
     "ml_headline": "Preserving 79 rare hereditary manuscripts ethically",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): Preserving 79 rare hereditary manuscripts ethically. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Preserving 79 rare hereditary manuscripts ethically.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D19",
@@ -4266,7 +4520,9 @@
     "ml_headline": "Parent-child interaction and co-regulation",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): Parent-child interaction and co-regulation. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Parent-child interaction and co-regulation.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D19",
@@ -4283,7 +4539,9 @@
     "ml_headline": "Sleep, stress, and nutrition in skin clarity",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): Sleep, stress, and nutrition in skin clarity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Sleep, stress, and nutrition in skin clarity.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D19",
@@ -4300,7 +4558,9 @@
     "ml_headline": "How Ashtavaidya lineage connects to Trivandrum",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): How Ashtavaidya lineage connects to Trivandrum. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "How Ashtavaidya lineage connects to Trivandrum.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D19",
@@ -4317,7 +4577,9 @@
     "ml_headline": "How Ashtavaidya methodology meets Kottar traditions",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): How Ashtavaidya methodology meets Kottar traditions. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "How Ashtavaidya methodology meets Kottar traditions.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D19",
@@ -4334,7 +4596,9 @@
     "ml_headline": "Documenting community impact with dignity",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): Documenting community impact with dignity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Documenting community impact with dignity.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D19",
@@ -4351,7 +4615,9 @@
     "ml_headline": "Regional heritage continuity across generations",
     "en_summary": "Day 19 (Conditions, Pathways & Responsible Boundaries): Regional heritage continuity across generations. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Regional heritage continuity across generations.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D20",
@@ -4368,7 +4634,9 @@
     "ml_headline": "The eight branches (Ashtanga) of Ayurveda explained",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): The eight branches (Ashtanga) of Ayurveda explained. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "The eight branches (Ashtanga) of Ayurveda explained.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D20",
@@ -4385,7 +4653,9 @@
     "ml_headline": "Notice, do not panic: early developmental signals",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Notice, do not panic: early developmental signals. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Notice, do not panic: early developmental signals.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D20",
@@ -4402,7 +4672,9 @@
     "ml_headline": "Did you know: over-exfoliation disrupts barrier lipids",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Did you know: over-exfoliation disrupts barrier lipids. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Did you know: over-exfoliation disrupts barrier lipids.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D20",
@@ -4419,7 +4691,9 @@
     "ml_headline": "Coastal and Western Ghats microclimates in daily health",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Coastal and Western Ghats microclimates in daily health. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Coastal and Western Ghats microclimates in daily health.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D20",
@@ -4436,7 +4710,9 @@
     "ml_headline": "Coastal humidity and commuter joint stiffness",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Coastal humidity and commuter joint stiffness. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Coastal humidity and commuter joint stiffness.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D20",
@@ -4453,7 +4729,9 @@
     "ml_headline": "Saveable family screening checklist for parents",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Saveable family screening checklist for parents. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Saveable family screening checklist for parents.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D20",
@@ -4470,7 +4748,9 @@
     "ml_headline": "Saveable temple-heritage reading notes",
     "en_summary": "Day 20 (Conditions, Pathways & Responsible Boundaries): Saveable temple-heritage reading notes. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Saveable temple-heritage reading notes.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D21",
@@ -4487,7 +4767,9 @@
     "ml_headline": "Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Physician portraits: Ashtavaidyan Pulamanthole Sankaran Mooss.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D21",
@@ -4504,7 +4786,9 @@
     "ml_headline": "Autism Spectrum Disorder (ASD) in simple language",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Autism Spectrum Disorder (ASD) in simple language. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Autism Spectrum Disorder (ASD) in simple language.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D21",
@@ -4521,7 +4805,9 @@
     "ml_headline": "Myth vs. fact: acne is not just poor hygiene",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Myth vs. fact: acne is not just poor hygiene. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: acne is not just poor hygiene.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D21",
@@ -4538,7 +4824,9 @@
     "ml_headline": "Capital desk posture and cervical/lumbar strain",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Capital desk posture and cervical/lumbar strain. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Capital desk posture and cervical/lumbar strain.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D21",
@@ -4555,7 +4843,9 @@
     "ml_headline": "Myth vs. fact: kitchen spices vs. clinical dosing",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Myth vs. fact: kitchen spices vs. clinical dosing. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Myth vs. fact: kitchen spices vs. clinical dosing.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D21",
@@ -4572,7 +4862,9 @@
     "ml_headline": "Ayurveda Thanal Foundation: non-profit care mission",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Ayurveda Thanal Foundation: non-profit care mission. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ayurveda Thanal Foundation: non-profit care mission.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D21",
@@ -4589,7 +4881,9 @@
     "ml_headline": "Sarvaroga Nivarana temple heritage and calm reflection",
     "en_summary": "Day 21 (Conditions, Pathways & Responsible Boundaries): Sarvaroga Nivarana temple heritage and calm reflection. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sarvaroga Nivarana temple heritage and calm reflection.\n\nNarrative stage: Conditions, Pathways & Responsible Boundaries. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D22",
@@ -4606,7 +4900,9 @@
     "ml_headline": "Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Migraine & headache inquiry: Ashtavaidyan Pulamanthole Jayasankaran Mooss.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D22",
@@ -4623,7 +4919,9 @@
     "ml_headline": "Cerebral Palsy (CP): posture, tone, and early review",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Cerebral Palsy (CP): posture, tone, and early review. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Cerebral Palsy (CP): posture, tone, and early review.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D22",
@@ -4640,7 +4938,9 @@
     "ml_headline": "Pigmentation and uneven tone: sun and inflammation",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Pigmentation and uneven tone: sun and inflammation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pigmentation and uneven tone: sun and inflammation.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D22",
@@ -4657,7 +4957,9 @@
     "ml_headline": "Monsoon humidity and joint comfort literacy",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Monsoon humidity and joint comfort literacy. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Monsoon humidity and joint comfort literacy.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D22",
@@ -4674,7 +4976,9 @@
     "ml_headline": "Prescription rule: Dasamoolarishtam under doctor guidance",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Prescription rule: Dasamoolarishtam under doctor guidance. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Prescription rule: Dasamoolarishtam under doctor guidance.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D22",
@@ -4691,7 +4995,9 @@
     "ml_headline": "1000 Kunjungalukku Jeevaninte Vagdanam overview",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): 1000 Kunjungalukku Jeevaninte Vagdanam overview. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "1000 Kunjungalukku Jeevaninte Vagdanam overview.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D22",
@@ -4708,7 +5014,9 @@
     "ml_headline": "Sacred groves and ecological memory in Kerala",
     "en_summary": "Day 22 (Regional Centres, Continuity & Saveable Guides): Sacred groves and ecological memory in Kerala. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Sacred groves and ecological memory in Kerala.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D23",
@@ -4725,7 +5033,9 @@
     "ml_headline": "Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Pediatric OP leadership: Ashtavaidyan Pulamanthole Aryan Narayanan Mooss.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D23",
@@ -4742,7 +5052,9 @@
     "ml_headline": "Speech delay and global developmental delay basics",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Speech delay and global developmental delay basics. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Speech delay and global developmental delay basics.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D23",
@@ -4759,7 +5071,9 @@
     "ml_headline": "Sensitive and reactive skin in humid climates",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Sensitive and reactive skin in humid climates. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Sensitive and reactive skin in humid climates.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D23",
@@ -4776,7 +5090,9 @@
     "ml_headline": "Myth vs. fact: herbal teas vs. physician evaluation",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Myth vs. fact: herbal teas vs. physician evaluation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: herbal teas vs. physician evaluation.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D23",
@@ -4793,7 +5109,9 @@
     "ml_headline": "Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Dual-logo lockup governance: Agni Ayurveda x Pulamanthole Mooss.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D23",
@@ -4810,7 +5128,9 @@
     "ml_headline": "Why early family support reduces long-term barriers",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Why early family support reduces long-term barriers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Why early family support reduces long-term barriers.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D23",
@@ -4827,7 +5147,9 @@
     "ml_headline": "Architectural quietude and seasonal observance",
     "en_summary": "Day 23 (Regional Centres, Continuity & Saveable Guides): Architectural quietude and seasonal observance. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Architectural quietude and seasonal observance.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D24",
@@ -4844,7 +5166,9 @@
     "ml_headline": "Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Outpatient & consultation discipline: Dr. Rosni and Dr. Sudharma.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D24",
@@ -4861,7 +5185,9 @@
     "ml_headline": "ADHD and sensory processing differences at school",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): ADHD and sensory processing differences at school. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "ADHD and sensory processing differences at school.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D24",
@@ -4878,7 +5204,9 @@
     "ml_headline": "Scalp health and dandruff vs. dry flaking",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): Scalp health and dandruff vs. dry flaking. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Scalp health and dandruff vs. dry flaking.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D24",
@@ -4895,7 +5223,9 @@
     "ml_headline": "Responsible medicine boundaries in household care",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): Responsible medicine boundaries in household care. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Responsible medicine boundaries in household care.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D24",
@@ -4912,7 +5242,9 @@
     "ml_headline": "First-visit checklist at Agni Ayurveda Hospital Nagercoil",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): First-visit checklist at Agni Ayurveda Hospital Nagercoil. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "First-visit checklist at Agni Ayurveda Hospital Nagercoil.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D24",
@@ -4929,7 +5261,9 @@
     "ml_headline": "Ethical fundraising and transparent community aid",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): Ethical fundraising and transparent community aid. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Ethical fundraising and transparent community aid.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D24",
@@ -4946,7 +5280,9 @@
     "ml_headline": "Community harmony and non-commercial stewardship",
     "en_summary": "Day 24 (Regional Centres, Continuity & Saveable Guides): Community harmony and non-commercial stewardship. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Community harmony and non-commercial stewardship.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D25",
@@ -4963,7 +5299,9 @@
     "ml_headline": "Agni, Srotas, and Samprapti in plain language",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Agni, Srotas, and Samprapti in plain language. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Agni, Srotas, and Samprapti in plain language.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D25",
@@ -4980,7 +5318,9 @@
     "ml_headline": "Learning difficulties and executive-function support",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Learning difficulties and executive-function support. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Learning difficulties and executive-function support.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D25",
@@ -4997,7 +5337,9 @@
     "ml_headline": "Classical Ayurvedic botanicals: suitability and limits",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Classical Ayurvedic botanicals: suitability and limits. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Classical Ayurvedic botanicals: suitability and limits.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D25",
@@ -5014,7 +5356,9 @@
     "ml_headline": "Introducing the Pulamanthole Mooss Trivandrum centre",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Introducing the Pulamanthole Mooss Trivandrum centre. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Introducing the Pulamanthole Mooss Trivandrum centre.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D25",
@@ -5031,7 +5375,9 @@
     "ml_headline": "Screening before Panchakarma and external therapies",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Screening before Panchakarma and external therapies. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Screening before Panchakarma and external therapies.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D25",
@@ -5048,7 +5394,9 @@
     "ml_headline": "Bridging rural access without compromising standards",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Bridging rural access without compromising standards. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Bridging rural access without compromising standards.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D25",
@@ -5065,7 +5413,9 @@
     "ml_headline": "Documented history vs. oral temple legends",
     "en_summary": "Day 25 (Regional Centres, Continuity & Saveable Guides): Documented history vs. oral temple legends. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Documented history vs. oral temple legends.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D26",
@@ -5082,7 +5432,9 @@
     "ml_headline": "Myth vs. fact: Ayurveda is not instant self-medication",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Myth vs. fact: Ayurveda is not instant self-medication. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Myth vs. fact: Ayurveda is not instant self-medication.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D26",
@@ -5099,7 +5451,9 @@
     "ml_headline": "Multidisciplinary care: SLP, OT, PT, and special education",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Multidisciplinary care: SLP, OT, PT, and special education. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Multidisciplinary care: SLP, OT, PT, and special education.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D26",
@@ -5116,7 +5470,9 @@
     "ml_headline": "Abhyanga-inspired relaxation vs. clinical cosmetology",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Abhyanga-inspired relaxation vs. clinical cosmetology. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Abhyanga-inspired relaxation vs. clinical cosmetology.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D26",
@@ -5133,7 +5489,9 @@
     "ml_headline": "What to bring to your first Trivandrum consultation",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): What to bring to your first Trivandrum consultation. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "What to bring to your first Trivandrum consultation.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D26",
@@ -5150,7 +5508,9 @@
     "ml_headline": "Care line +91 73050 60773 routing and consultation hours",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Care line +91 73050 60773 routing and consultation hours. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Care line +91 73050 60773 routing and consultation hours.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D26",
@@ -5167,7 +5527,9 @@
     "ml_headline": "Caregiver education workshops across Malappuram",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Caregiver education workshops across Malappuram. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Caregiver education workshops across Malappuram.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D26",
@@ -5184,7 +5546,9 @@
     "ml_headline": "Respectful visitor etiquette and seasonal stillness",
     "en_summary": "Day 26 (Regional Centres, Continuity & Saveable Guides): Respectful visitor etiquette and seasonal stillness. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Respectful visitor etiquette and seasonal stillness.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_left",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D27",
@@ -5201,7 +5565,9 @@
     "ml_headline": "Prescription governance: Dasamoolarishtam is doctor-prescribed only",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Prescription governance: Dasamoolarishtam is doctor-prescribed only. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Prescription governance: Dasamoolarishtam is doctor-prescribed only.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D27",
@@ -5218,7 +5584,9 @@
     "ml_headline": "Where supportive Ayurveda complements rehabilitation",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Where supportive Ayurveda complements rehabilitation. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Where supportive Ayurveda complements rehabilitation.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D27",
@@ -5235,7 +5603,9 @@
     "ml_headline": "Patch-testing and avoiding unverified fairness creams",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Patch-testing and avoiding unverified fairness creams. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Patch-testing and avoiding unverified fairness creams.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D27",
@@ -5252,7 +5622,9 @@
     "ml_headline": "OP triage, screening, and referral continuity",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): OP triage, screening, and referral continuity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "OP triage, screening, and referral continuity.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D27",
@@ -5269,7 +5641,9 @@
     "ml_headline": "Post-travel and heat-hydration habits in Nagercoil",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Post-travel and heat-hydration habits in Nagercoil. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Post-travel and heat-hydration habits in Nagercoil.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D27",
@@ -5286,7 +5660,9 @@
     "ml_headline": "Responsible medicine governance in charitable drives",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Responsible medicine governance in charitable drives. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Responsible medicine governance in charitable drives.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D27",
@@ -5303,7 +5679,9 @@
     "ml_headline": "Preserving living cultural memory without branding",
     "en_summary": "Day 27 (Regional Centres, Continuity & Saveable Guides): Preserving living cultural memory without branding. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Preserving living cultural memory without branding.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "editorial_split_right",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D28",
@@ -5320,7 +5698,9 @@
     "ml_headline": "Seasonal Ritucharya and dietary restraint",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Seasonal Ritucharya and dietary restraint. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Seasonal Ritucharya and dietary restraint.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D28",
@@ -5337,7 +5717,9 @@
     "ml_headline": "Pediatric external care boundaries: Chemparathyadi keram context",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Pediatric external care boundaries: Chemparathyadi keram context. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Pediatric external care boundaries: Chemparathyadi keram context.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D28",
@@ -5354,7 +5736,9 @@
     "ml_headline": "Minimalist AM/PM barrier-first routines",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Minimalist AM/PM barrier-first routines. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Minimalist AM/PM barrier-first routines.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D28",
@@ -5371,7 +5755,9 @@
     "ml_headline": "Consent-led community talks with local historians",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Consent-led community talks with local historians. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Consent-led community talks with local historians.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D28",
@@ -5388,7 +5774,9 @@
     "ml_headline": "Elder mobility and caregiver support in Kanyakumari",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Elder mobility and caregiver support in Kanyakumari. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Elder mobility and caregiver support in Kanyakumari.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D28",
@@ -5405,7 +5793,9 @@
     "ml_headline": "Partnering with local schools and health workers",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Partnering with local schools and health workers. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Partnering with local schools and health workers.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D28",
@@ -5422,7 +5812,9 @@
     "ml_headline": "Evening reflection and mindful pacing",
     "en_summary": "Day 28 (Regional Centres, Continuity & Saveable Guides): Evening reflection and mindful pacing. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Evening reflection and mindful pacing.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "monograph_top_frame",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D29",
@@ -5439,7 +5831,9 @@
     "ml_headline": "Before Panchakarma: Purvakarma and medical screening",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Before Panchakarma: Purvakarma and medical screening. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Before Panchakarma: Purvakarma and medical screening.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D29",
@@ -5456,7 +5850,9 @@
     "ml_headline": "Separating established evidence from online claims",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Separating established evidence from online claims. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Separating established evidence from online claims.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D29",
@@ -5473,7 +5869,9 @@
     "ml_headline": "Consultation mapping and realistic timelines",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Consultation mapping and realistic timelines. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Consultation mapping and realistic timelines.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D29",
@@ -5490,7 +5888,9 @@
     "ml_headline": "Seasonal kitchen habits for capital households",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Seasonal kitchen habits for capital households. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Seasonal kitchen habits for capital households.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D29",
@@ -5507,7 +5907,9 @@
     "ml_headline": "Consent-led local awareness initiatives",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Consent-led local awareness initiatives. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Consent-led local awareness initiatives.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D29",
@@ -5524,7 +5926,9 @@
     "ml_headline": "Documenting community impact with dignity",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Documenting community impact with dignity. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Documenting community impact with dignity.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D29",
@@ -5541,7 +5945,9 @@
     "ml_headline": "Regional heritage continuity across generations",
     "en_summary": "Day 29 (Regional Centres, Continuity & Saveable Guides): Regional heritage continuity across generations. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Regional heritage continuity across generations.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "archive_inset_bottom",
+    "provenance_tag": "temple_heritage_exempt"
   },
   {
     "queue_id": "HOSP-RESET-D30",
@@ -5558,7 +5964,9 @@
     "ml_headline": "Inside the pharmacy: 300+ annual preparations and batch checks",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Inside the pharmacy: 300+ annual preparations and batch checks. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Inside the pharmacy: 300+ annual preparations and batch checks.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "PMIC-RESET-D30",
@@ -5575,7 +5983,9 @@
     "ml_headline": "Caregiver pacing and family-centred goal setting",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Caregiver pacing and family-centred goal setting. Evidence-bounded story arc; logo_rule=mooss_plus_pmic.",
     "caption": "Caregiver pacing and family-centred goal setting.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "BLOOM-RESET-D30",
@@ -5592,7 +6002,9 @@
     "ml_headline": "Long-term seasonal maintenance at Vedic Bloom",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Long-term seasonal maintenance at Vedic Bloom. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Long-term seasonal maintenance at Vedic Bloom.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TRV-RESET-D30",
@@ -5609,7 +6021,9 @@
     "ml_headline": "Saveable 30-day routine review for Trivandrum families",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Saveable 30-day routine review for Trivandrum families. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Saveable 30-day routine review for Trivandrum families.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "NGC-RESET-D30",
@@ -5626,7 +6040,9 @@
     "ml_headline": "Saveable Nagercoil seasonal care guide",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Saveable Nagercoil seasonal care guide. Evidence-bounded story arc; logo_rule=dual_logo_nagercoil.",
     "caption": "Saveable Nagercoil seasonal care guide.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. Physician consultation required; Dasamoolarishtam is doctor-prescribed only. Nagercoil Helpline: +91 73050 60773. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "THANAL-RESET-D30",
@@ -5643,7 +6059,9 @@
     "ml_headline": "Saveable family screening checklist for parents",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Saveable family screening checklist for parents. Evidence-bounded story arc; logo_rule=mooss_horizontal.",
     "caption": "Saveable family screening checklist for parents.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#ayurvedathanalfoundation #pulamantholemoossfreetreatment #pulamantholemooss",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "verified_editorial_shoot"
   },
   {
     "queue_id": "TEMPLE-RESET-D30",
@@ -5660,6 +6078,8 @@
     "ml_headline": "Saveable temple-heritage reading notes",
     "en_summary": "Day 30 (Regional Centres, Continuity & Saveable Guides): Saveable temple-heritage reading notes. Evidence-bounded story arc; logo_rule=temple_exempt.",
     "caption": "Saveable temple-heritage reading notes.\n\nNarrative stage: Regional Centres, Continuity & Saveable Guides. \n\n#pulamantholemooss #ayurveda",
-    "status": "RESET_PENDING_COMPOSITE"
+    "status": "RESET_PENDING_COMPOSITE",
+    "layout_grid": "field_note_asymmetric",
+    "provenance_tag": "temple_heritage_exempt"
   }
 ]
