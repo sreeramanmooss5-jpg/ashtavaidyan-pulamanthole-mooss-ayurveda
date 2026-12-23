@@ -12,7 +12,7 @@ PLATES_DIR = REPO_ROOT / "assets/plates"
 OUT_DIR = REPO_ROOT / "assets/published"
 STATE_FILE = REPO_ROOT / "state/posted_hashes.json"
 
-BANNED_CLAIM_TERMS = ("cure", "100% relief", "guaranteed", "permanent fix")
+BANNED_CLAIM_TERMS = ("cure", "100% relief", "guaranteed", "permanent fix", "moossy", "srd ayurveda")
 
 ACCOUNT_RULES = {
     "agniayurveda_2026": {
@@ -28,6 +28,7 @@ ACCOUNT_RULES = {
     "mooss.ayurveda": {"mode": "mooss_horizontal", "footer_phone": None},
     "vedic.bloom": {"mode": "mooss_horizontal", "footer_phone": None},
     "inherited_clinic": {"mode": "mooss_plus_pmic", "footer_phone": None},
+    "ayurveda_thanal_foundation": {"mode": "mooss_horizontal", "footer_phone": None},
 }
 
 
@@ -41,11 +42,13 @@ def load_state() -> dict:
     return {"hashes": [], "topics": {}}
 
 
-def validate_caption(caption: str) -> None:
+def validate_caption(caption: str, mode: str) -> None:
     lower = caption.lower()
     for term in BANNED_CLAIM_TERMS:
         if term in lower:
             raise ValueError(f"Blocked non-compliant caption term: {term}")
+    if mode == "dual_logo_nagercoil" and "+91 73050 60773" not in caption:
+        raise ValueError("Nagercoil caption missing mandatory +91 73050 60773 footer/contact")
 
 
 def paste_fitted(canvas: Image.Image, logo_path: Path, box: tuple[int, int, int, int]) -> None:
@@ -132,11 +135,12 @@ def main() -> None:
 
     for item in accounts:
         handle = item["handle"]
+        rule = ACCOUNT_RULES.get(handle, {"mode": "mooss_horizontal", "footer_phone": None})
         topic = item["topic"]
         caption = item["caption"]
         plate_path = PLATES_DIR / item["plate_file"]
 
-        validate_caption(caption)
+        validate_caption(caption, rule["mode"])
         used_topics = state["topics"].setdefault(handle, [])
         if topic in used_topics:
             print(f"SKIP {handle}: repeat topic '{topic}'")
