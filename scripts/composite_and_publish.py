@@ -42,6 +42,32 @@ def load_state() -> dict:
     return {"hashes": [], "topics": {}}
 
 
+
+ALLOWED_LAYOUT_GRIDS = (
+    "editorial_split_left",
+    "editorial_split_right",
+    "monograph_top_frame",
+    "archive_inset_bottom",
+    "field_note_asymmetric",
+)
+BLOCKED_PROVENANCE_TAGS = ("synthetic_face", "stock_template", "ai_gloss", "bni_photo")
+
+
+def validate_provenance_and_layout(item: dict, state: dict, handle: str) -> None:
+    provenance = str(item.get("provenance_tag", "verified_shoot")).lower()
+    for bad in BLOCKED_PROVENANCE_TAGS:
+        if bad in provenance:
+            raise ValueError(f"Blocked unverified asset provenance for {handle}: {provenance}")
+    if not item.get("plate_sha256") and os.getenv("REQUIRE_PLATE_SHA256", "false").lower() == "true":
+        raise ValueError(f"Missing plate_sha256 provenance manifest entry for {handle}")
+    layout_grid = item.get("layout_grid", "editorial_split_left")
+    if layout_grid not in ALLOWED_LAYOUT_GRIDS:
+        raise ValueError(f"Invalid layout_grid '{layout_grid}' for {handle}")
+    last_grids = state.setdefault("last_layout_grids", {})
+    if last_grids.get(handle) == layout_grid:
+        raise ValueError(f"Consecutive duplicate layout_grid '{layout_grid}' blocked for {handle}")
+    last_grids[handle] = layout_grid
+
 def validate_caption(caption: str, mode: str) -> None:
     lower = caption.lower()
     for term in BANNED_CLAIM_TERMS:
@@ -140,6 +166,7 @@ def main() -> None:
         caption = item["caption"]
         plate_path = PLATES_DIR / item["plate_file"]
 
+        validate_provenance_and_layout(item, state, handle)
         validate_caption(caption, rule["mode"])
         used_topics = state["topics"].setdefault(handle, [])
         if topic in used_topics:
