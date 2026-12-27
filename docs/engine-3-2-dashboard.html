@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pulamanthole Mooss — Engine 3.2 Cohort &amp; Conversion Console</title>
+<style>
+  :root { --forest:#174A3A; --botanical:#3F6B45; --gold:#B58A3A; --beige:#E9DDC7; --offwhite:#F8F5EE; }
+  body { margin:0; font-family: Manrope, system-ui, sans-serif; background:var(--offwhite); color:var(--forest); }
+  header { background:var(--forest); color:var(--offwhite); padding:22px 32px; border-bottom:4px solid var(--gold); }
+  h1,h2 { font-family: "Cormorant Garamond", Georgia, serif; margin:0 0 6px; }
+  .wrap { max-width:1180px; margin:24px auto; padding:0 20px; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; }
+  button { background:var(--forest); color:var(--offwhite); border:1px solid var(--gold); padding:8px 14px; border-radius:6px; cursor:pointer; font-size:13px; }
+  button.active { background:var(--gold); color:var(--forest); font-weight:700; }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden; margin-bottom:22px; }
+  th,td { padding:10px 12px; border-bottom:1px solid #ebe3d5; text-align:left; font-size:13px; }
+  th { background:var(--beige); }
+  .pill { font-size:11px; padding:2px 8px; border-radius:999px; background:var(--beige); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Pulamanthole Mooss — Engine 3.2 Cohort &amp; Attribution Console</h1>
+  <div>Source: Meta Graph API (30d + Media Sample) &amp; GitHub <code>main</code> | Period: 2026-11-27 to 2026-12-27 | Updated: 2026-12-27T07:00Z | Meta Ads Cap: ₹1,200/day</div>
+</header>
+<div class="wrap">
+  <div class="toolbar" role="group" aria-label="Cohort Window Filter">
+    <button class="active" onclick="filterCohort('all', this)">All Cohorts</button>
+    <button onclick="filterCohort('24h', this)">24h Window</button>
+    <button onclick="filterCohort('72h', this)">72h Window</button>
+    <button onclick="filterCohort('168h', this)">168h Window</button>
+  </div>
+  <h2>Creative Cohort Ledger (Verified Sample)</h2>
+  <table id="cohortTable">
+    <thead><tr><th>Account</th><th>Media ID</th><th>Format</th><th>Cohort</th><th>Reach / Views</th><th>Saves / Shares</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr data-cohort="72h"><td>@ayurveda_pulamantholemooss</td><td>18149539138596165</td><td>CAROUSEL_ALBUM</td><td>72h</td><td>810 / 1,859</td><td>14 / 8</td><td><span class="pill">High-Performing</span></td></tr>
+      <tr data-cohort="168h"><td>@ayurveda_pulamantholemooss</td><td>18176187700476575</td><td>REELS</td><td>168h</td><td>1,311 / 1,939</td><td>2 / 3</td><td><span class="pill">High-Performing</span></td></tr>
+      <tr data-cohort="168h"><td>@agniayurveda_2026</td><td>18653767585047300</td><td>REELS</td><td>168h</td><td>120 / 178</td><td>2 / 0</td><td><span class="pill">Tamil-First Leader</span></td></tr>
+    </tbody>
+  </table>
+  <h2>8-Stage Patient Funnel &amp; Connector Truth</h2>
+  <table>
+    <thead><tr><th>Stage / Source</th><th>Routing / Scope</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>WhatsApp Attribution Links</td><td>Main: 919778004082 • Agni: 917305060773 • Vedic Bloom: 919447266229</td><td><span class="pill">Active (PHI-Safe)</span></td></tr>
+      <tr><td>8 Funnel Stages</td><td>new_enquiry -> contacted -> qualified -> appointment_booked -> appointment_attended -> op_consultation_completed -> ip_admission -> closed_lost</td><td><span class="pill">Schema Ready</span></td></tr>
+      <tr><td>CRM / EHR / GBP / Search Console / YT / LinkedIn</td><td>Hospital OP/IP reconciliation &amp; external search/video feeds</td><td><span class="pill">NOT CONNECTED</span></td></tr>
+    </tbody>
+  </table>
+</div>
+<script>
+function filterCohort(cohort, btn) {
+  document.querySelectorAll('.toolbar button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#cohortTable tbody tr').forEach(tr => {
+    tr.style.display = (cohort === 'all' || tr.dataset.cohort === cohort) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
