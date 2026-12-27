@@ -14,6 +14,9 @@ on:
           - 'true'
           - 'false'
 
+permissions:
+  contents: read
+
 jobs:
   autopost:
     runs-on: ubuntu-latest
