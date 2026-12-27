@@ -1,0 +1,17 @@
+{
+  "schema_version": "3.1",
+  "snapshots": [
+    {
+      "checked_at_utc": "2026-12-27T06:50:00Z",
+      "engine": "3.1",
+      "media_sampled": 35,
+      "classifications": {
+        "high_performing": 8,
+        "average_performing": 16,
+        "underperforming": 5,
+        "insufficient_data": 6
+      },
+      "note": "Per-post lifetime media insights retrieved; true 24h/72h/168h delta cohorts require scheduled repeat pulls."
+    }
+  ]
+}
