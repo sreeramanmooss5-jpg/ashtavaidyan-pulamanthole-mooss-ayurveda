@@ -29,6 +29,23 @@
         "youtube": "NOT CONNECTED",
         "linkedin": "NOT CONNECTED"
       }
+    },
+    {
+      "checked_at_utc": "2026-12-27T09:17:03Z",
+      "engine": "3.2",
+      "queue_file": "data/all_connected_profiles_queue.json",
+      "queue_commit": "76baad4013dbc118c8823371399f7a35766fc14c",
+      "total_queue_items": 371,
+      "finding_count": 0,
+      "ngc_reset_tamil_first_localized": 30,
+      "connectors": {
+        "crm_hubspot": "NOT CONNECTED",
+        "hospital_ehr_op_ip": "NOT CONNECTED",
+        "google_business_profile": "NOT CONNECTED",
+        "google_search_console": "NOT CONNECTED",
+        "youtube": "NOT CONNECTED",
+        "linkedin": "NOT CONNECTED"
+      }
     }
   ]
 }
