@@ -226,11 +226,109 @@ def append_snapshot(log_path: Path, entry: dict) -> dict:
     return existing
 
 
-def main() -> int:
-    queue_path = Path(sys.argv[1] if len(sys.argv) > 1 else "data/all_connected_profiles_queue.json")
-    out_path = Path(sys.argv[2] if len(sys.argv) > 2 else "data/insights_audit_log.json")
+def summarize_attribution_rows(records: list[dict]) -> list[dict]:
+    grouped: dict[tuple[str, str, str], dict] = {}
+    for rec in records:
+        key = (
+            str(rec.get("account", "")),
+            str(rec.get("location", "")),
+            str(rec.get("service_category", "")),
+        )
+        bucket = grouped.setdefault(
+            key,
+            {
+                "account": key[0],
+                "location": key[1],
+                "service_category": key[2],
+                "total_records": 0,
+                "new_enquiry": 0,
+                "contacted": 0,
+                "qualified": 0,
+                "appointment_booked": 0,
+                "appointment_attended": 0,
+                "op_consultation_completed": 0,
+                "ip_admission": 0,
+                "closed_lost": 0,
+            },
+        )
+        bucket["total_records"] += 1
+        stage = str(rec.get("stage", "new_enquiry"))
+        if stage in bucket:
+            bucket[stage] += 1
+    return [grouped[k] for k in sorted(grouped.keys())]
+
+
+def export_attribution_summary_csv(records: list[dict], summary_path: Path) -> Path:
+    rows = summarize_attribution_rows(records)
+    fields = [
+        "account",
+        "location",
+        "service_category",
+        "total_records",
+        "new_enquiry",
+        "contacted",
+        "qualified",
+        "appointment_booked",
+        "appointment_attended",
+        "op_consultation_completed",
+        "ip_admission",
+        "closed_lost",
+    ]
+    summary_path.parent.mkdir(parents=True, exist_ok=True)
+    with summary_path.open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=fields)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow(row)
+    return summary_path
+
+
+def load_attribution_records(records_path: Path) -> list[dict]:
+    if not records_path.exists():
+        return []
+    if records_path.suffix.lower() == ".csv":
+        with records_path.open("r", newline="", encoding="utf-8") as fh:
+            return list(csv.DictReader(fh))
+    data = json.loads(records_path.read_text(encoding="utf-8"))
+    if isinstance(data, list):
+        return [r for r in data if isinstance(r, dict)]
+    if isinstance(data, dict) and isinstance(data.get("records"), list):
+        return [r for r in data["records"] if isinstance(r, dict)]
+    return []
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    args_list = sys.argv[1:] if argv is None else argv
+    parser = argparse.ArgumentParser(description="Pulamanthole Mooss Engine 3.2 insights & attribution logger")
+    parser.add_argument("queue_arg", nargs="?", default="data/all_connected_profiles_queue.json")
+    parser.add_argument("out_arg", nargs="?", default="data/insights_audit_log.json")
+    parser.add_argument("--queue", dest="queue_opt", default=None)
+    parser.add_argument("--out", dest="out_opt", default=None)
+    parser.add_argument("--attribution-input", default=None, help="Optional PHI-safe CSV/JSON attribution records")
+    parser.add_argument("--export-attribution-csv", default=None, help="Export normalized attribution rows CSV")
+    parser.add_argument(
+        "--export-attribution-summary",
+        default=None,
+        help="Export aggregated account/location/service funnel summary CSV",
+    )
+    parsed = parser.parse_args(args_list)
+
+    queue_path = Path(parsed.queue_opt or parsed.queue_arg)
+    out_path = Path(parsed.out_opt or parsed.out_arg)
     findings = check_queue_conflicts(queue_path)
     now_dt = datetime.now(timezone.utc)
+
+    records = load_attribution_records(Path(parsed.attribution_input)) if parsed.attribution_input else []
+    funnel_summary = reconcile_funnel_records(records)
+    exported_rows_csv = None
+    exported_summary_csv = None
+    if parsed.export_attribution_csv:
+        exported_rows_csv = str(export_attribution_csv(records, Path(parsed.export_attribution_csv)))
+    if parsed.export_attribution_summary:
+        exported_summary_csv = str(export_attribution_summary_csv(records, Path(parsed.export_attribution_summary)))
+
     snapshot = {
         "checked_at_utc": now_dt.isoformat(),
         "engine": "3.2",
@@ -247,6 +345,7 @@ def main() -> int:
             "youtube": "NOT CONNECTED",
             "linkedin": "NOT CONNECTED",
         },
+        "funnel_reconciliation": funnel_summary,
         "finding_count": len(findings),
         "findings_sample": findings[:50],
     }
@@ -255,6 +354,9 @@ def main() -> int:
         "finding_count": len(findings),
         "snapshots_total": len(store["snapshots"]),
         "log_path": str(out_path),
+        "crm_status": funnel_summary["crm_status"],
+        "exported_attribution_csv": exported_rows_csv,
+        "exported_attribution_summary": exported_summary_csv,
     }))
     return 0
 
