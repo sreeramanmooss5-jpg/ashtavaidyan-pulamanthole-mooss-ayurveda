@@ -9,7 +9,7 @@ on:
         description: 'Run logo and queue verification without publishing'
         required: false
         default: 'true'
-        type: choice
+      type: choice
         options:
           - 'true'
           - 'false'
@@ -52,6 +52,8 @@ jobs:
           else:
               print("Skipping composite_and_publish.py run: IG_ACCOUNTS_JSON or PUBLIC_BASE_URL not configured.")
           PY
+      - name: Run queue location-guard and 24h/72h/7d audit logger
+        run: python3 scripts/insights_logger.py data/all_connected_profiles_queue.json data/insights_audit_log.json
       - name: Dispatch today's multi-profile patient-first items
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -90,7 +92,7 @@ jobs:
                   with urllib.request.urlopen(req, timeout=30) as resp:
                       print("FB feed response:", resp.read().decode("utf-8"))
           else:
-              print("FB secrets not set or no unscheduled FB item for today.")
+              print("FB secrets not set or no unscheduled Hospital item for today.")
 
           ig_map_raw = os.environ.get("IG_ACCOUNT_MAP_JSON")
           if ig_map_raw:
