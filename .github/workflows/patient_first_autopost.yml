@@ -9,7 +9,7 @@ on:
         description: 'Run logo and queue verification without publishing'
         required: false
         default: 'true'
-      type: choice
+        type: choice
         options:
           - 'true'
           - 'false'
@@ -52,7 +52,7 @@ jobs:
           else:
               print("Skipping composite_and_publish.py run: IG_ACCOUNTS_JSON or PUBLIC_BASE_URL not configured.")
           PY
-      - name: Run queue location-guard and 24h/72h/7d audit logger
+      - name: Run queue location-guard, compliance check and 24h/72h/168h audit logger
         run: python3 scripts/insights_logger.py data/all_connected_profiles_queue.json data/insights_audit_log.json
       - name: Dispatch today's multi-profile patient-first items
         env:
