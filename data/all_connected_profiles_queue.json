@@ -9420,5 +9420,53 @@
     },
     "previous_status": "RESET_PENDING_COMPOSITE",
     "hold_reason": "Engine 3.3 editorial freeze (Hindi/unposted held; nothing deleted)"
+  },
+  {
+    "queue_id": "E33-VEDIC-20261229-1800",
+    "date": "2026-12-29",
+    "slot_IST": "18:00",
+    "account": "@vedic.bloom (29789788453957205)",
+    "platform": "instagram",
+    "type": "carousel",
+    "language": "en",
+    "topic": "Does 'natural' mean it won't irritate your skin?",
+    "status": "APPROVED",
+    "auto_approved": true
+  },
+  {
+    "queue_id": "E33-HT-20261229-1835",
+    "date": "2026-12-29",
+    "slot_IST": "18:35",
+    "account": "@ashtavaidya_healthtips (29105457342452246)",
+    "platform": "instagram",
+    "type": "carousel",
+    "language": "en",
+    "topic": "Not thirsty? You could still need water",
+    "status": "APPROVED",
+    "auto_approved": true
+  },
+  {
+    "queue_id": "E33-PMIC-20261229-2100",
+    "date": "2026-12-29",
+    "slot_IST": "21:00",
+    "account": "@inherited_clinic (39502823766029591)",
+    "platform": "instagram",
+    "type": "carousel",
+    "language": "ml+en",
+    "topic": "രണ്ടു വയസ്സിൽ കുട്ടി എത്ര വാക്കുകൾ പറയണം?",
+    "status": "APPROVED",
+    "auto_approved": true
+  },
+  {
+    "queue_id": "E33-PHARM-20261230-1700",
+    "date": "2026-12-30",
+    "slot_IST": "17:00",
+    "account": "@mooss.ayurveda (28801054912891308)",
+    "platform": "instagram",
+    "type": "carousel",
+    "language": "ml+en",
+    "topic": "അരിഷ്ടവും കഷായവും തമ്മിലുള്ള വ്യത്യാസം അറിയാമോ?",
+    "status": "APPROVED",
+    "auto_approved": true
   }
 ]
