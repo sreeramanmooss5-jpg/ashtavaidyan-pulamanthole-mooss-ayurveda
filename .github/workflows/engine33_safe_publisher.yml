@@ -1,0 +1,53 @@
+name: Engine 3.3 Safe Publisher (Approved Only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run only (must list ONLY APPROVED non-HOLD items)'
+        required: true
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+permissions:
+  contents: read
+
+jobs:
+  safe_publish_gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Evaluate APPROVED today slots (never publishes HOLD)
+        run: |
+          python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone, timedelta
+
+          ist_now = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+          today_str = ist_now.strftime('%Y-%m-%d')
+          now_hm = ist_now.strftime('%H:%M')
+
+          with open('data/all_connected_profiles_queue.json', encoding='utf-8') as f:
+              queue = json.load(f)
+
+          approved_today = []
+          blocked_hold = 0
+          for item in queue:
+              status = str(item.get('status', '')).upper()
+              if status == 'HOLD':
+                  blocked_hold += 1
+                  continue
+              if status == 'APPROVED' and item.get('date') == today_str and not item.get('live_permalink'):
+                  slot = str(item.get('slot_IST', '23:59'))
+                  if slot < now_hm:
+                      item['slot_IST'] = 'NEXT_ALLOWED_SLOT'
+                  approved_today.append(item)
+
+          print(f'IST={ist_now.isoformat()} | APPROVED_TODAY={len(approved_today)} | BLOCKED_HOLD={blocked_hold}')
+          for a in approved_today:
+              print('APPROVED:', a.get('queue_id'), a.get('account'), a.get('slot_IST'))
+          PY
